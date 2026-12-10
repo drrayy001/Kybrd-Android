@@ -10,7 +10,10 @@
 
 ![Kybrd Feature Banner](assets/kybrd_feature_graphic_1024x500.png)
 
-*More screenshots and demo GIFs coming soon.*
+| | | | |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/screenshot-1.png" alt="Kybrd Screenshot 1" width="200"> | <img src="assets/screenshot-2.png" alt="Kybrd Screenshot 2" width="200"> | <img src="assets/screenshot-3.png" alt="Kybrd Screenshot 3" width="200"> | <img src="assets/screenshot-4.png" alt="Kybrd Screenshot 4" width="200"> |
+| <img src="assets/screenshot-5.png" alt="Kybrd Screenshot 5" width="200"> | <img src="assets/screenshot-6.png" alt="Kybrd Screenshot 6" width="200"> | <img src="assets/screenshot-7.png" alt="Kybrd Screenshot 7" width="200"> | <img src="assets/screenshot-8.png" alt="Kybrd Screenshot 8" width="200"> |
 
 ---
 
