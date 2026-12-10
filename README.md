@@ -1,18 +1,8 @@
 # Kybrd
 
-**Fast smart Android keyboard with instant text expansion, AI writing tools, built-in calculator, and quick actions.**
+**Fast smart Android keyboard with instant text expansion, on-device & cloud AI writing tools, built-in utilities, and deep customization.**
 
-> **Note:** This repository is the **public release hub, preview showcase, and issue tracker** for Kybrd. The source code is closed-source and maintained privately.
-
----
-
-## ✨ Key Features
-
-- **Instant Text Expansion** — Type short triggers and expand them into full snippets, templates, or formatted text anywhere you type.
-- **AI Writing Assistant** — Rephrase, polish, or generate text directly from your keyboard while typing.
-- **Built-in Utilities** — Quick calculator, currency conversion, Wikipedia lookup, and contact insertion without leaving your current app.
-- **Image Insertion** — Insert images directly from the keyboard.
-- **Customizable & Fast** — Designed for speed on Android 10+ (API 29+).
+> **Note:** This repository is the **public showcase and issue tracker** for Kybrd. The source code is closed-source and maintained privately.
 
 ---
 
@@ -20,16 +10,52 @@
 
 ![Kybrd Feature Banner](assets/kybrd_feature_graphic_1024x500.png)
 
-*Add app screenshots or a short demo GIF here to show Kybrd in action.*
+*More screenshots and demo GIFs coming soon.*
 
 ---
 
-## 📥 Download & Preview Builds
+## 📥 Download
 
-- **Google Play:** *(Add your Play Store link here)*
-- **Preview / Beta APKs:** Check the [Releases](../../releases) page for signed preview builds and changelogs.
+- **Google Play:** *(Play Store link coming soon — paste your link here)*
 
 **Requirements:** Android 10 (API 29) or higher.
+
+---
+
+## ✨ Full Feature List
+
+### ⌨️ Smart Keyboard & Typing
+- **Glide / Swipe Typing** with live trail, candidate bubble, and word picker
+- **Multi-Language & Scripts** including Latin, Cyrillic, Greek, Middle Eastern, Indic phonetic, Korean (Cheonjiin), and Chinese (Pinyin)
+- **Cursor & Gesture Controls** — spacebar cursor scrubbing, flick gestures, arrow keys bar, and undo/redo edit history
+- **Radial Wheels** — quick-action radial wheel and word radial wheel for fast one-handed access
+- **Inline Autofill** integration
+- **Visual & Tactile Customization** — themes, background effects, key glow/motion animations, custom key sounds, and haptic feedback
+
+### ⚡ Instant Text Expansion & Media
+- **Text Shortcuts** — type short triggers to expand full snippets and templates in any app
+- **Dynamic Variables** — insert formatted dates/times, fill-in prompts, and context-aware values
+- **Image Shortcuts & Saved Images Vault** — insert saved images directly from the keyboard
+- **Folder Organization** — group and manage your shortcuts cleanly
+
+### 🤖 AI Writing Assistant & Voice
+- **AI Writing Tools** — rephrase, change tone/style, fix grammar, and generate text directly while typing
+- **On-Device Local LLM & Cloud Fallback** — run local models directly on your device or use cloud AI providers
+- **Smart Voice Input** — voice dictation with automatic punctuation, disfluency filtering, smart casing, and voice commands
+
+### 🛠️ Built-In Inline Utilities & Smart Actions
+- **Calculator & Math** — evaluate math expressions inline as you type
+- **Currency & Unit Converter** — convert currencies and units without switching apps
+- **Translation & Dictionary** — inline text translation with language detection and dictionary lookups
+- **Wikipedia & Web Search** — look up info or trigger web searches straight from the keyboard
+- **Contacts & Messaging** — quick contact lookup/insertion and messaging helpers
+- **Alarms, Timers & Location** — set alarms/timers or insert your location via quick triggers
+- **Text Formatting & Fancy Text** — apply text styles and fancy Unicode fonts inline
+- **App Suggestions** — quick app launcher triggers
+
+### 📋 Clipboard & Backup
+- **Clipboard Manager** — built-in clipboard history with sensitivity-aware handling for private clips
+- **Backup & Restore** — automatic local backups and Google Drive sync for your shortcuts and settings
 
 ---
 
@@ -38,7 +64,7 @@
 Found a bug or have an idea to make Kybrd better?
 
 - **[Report a Bug](../../issues/new?template=bug_report.yml)** — Please include your device model, Android version, Kybrd version, and steps to reproduce.
-- **[Request a Feature](../../issues/new?template=feature_request.yml)** — Describe your use case and how you'd like it to work.
+- **[Request a Feature](../../issues/new?template=feature_request.yml)** — Describe your use case and how it should work.
 - **[Discussions](../../discussions)** — General questions, tips, and feedback.
 
 ---
