@@ -16,7 +16,7 @@
 
 ## 📥 Download
 
-- **Google Play:** *(Play Store link coming soon — paste your link here)*
+- **[Download on Google Play](https://play.google.com/store/apps/details?id=com.ray.shortext)**
 
 **Requirements:** Android 10 (API 29) or higher.
 
