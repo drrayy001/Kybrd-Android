@@ -65,7 +65,6 @@ Found a bug or have an idea to make Kybrd better?
 
 - **[Report a Bug](../../issues/new?template=bug_report.yml)** — Please include your device model, Android version, Kybrd version, and steps to reproduce.
 - **[Request a Feature](../../issues/new?template=feature_request.yml)** — Describe your use case and how it should work.
-- **[Discussions](../../discussions)** — General questions, tips, and feedback.
 
 ---
 
