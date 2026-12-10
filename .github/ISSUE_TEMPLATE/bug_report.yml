@@ -1,0 +1,71 @@
+name: Bug Report
+description: Report a crash, visual glitch, or unexpected behavior in Kybrd
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Kybrd! Please fill out the details below so we can reproduce and fix the issue quickly.
+
+  - type: input
+    id: app_version
+    attributes:
+      label: Kybrd Version
+      description: Found in Kybrd Settings > About (e.g. 6.0)
+      placeholder: "e.g. 6.0"
+    validations:
+      required: true
+
+  - type: input
+    id: android_version
+    attributes:
+      label: Android Version
+      description: Android OS version (Kybrd supports Android 10+)
+      placeholder: "e.g. Android 14 / One UI 6.1"
+    validations:
+      required: true
+
+  - type: input
+    id: device_model
+    attributes:
+      label: Device Model
+      placeholder: "e.g. Pixel 8, Galaxy S24"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: How can we reproduce this?
+      placeholder: |
+        1. Open Kybrd in [app name]
+        2. Trigger '...'
+        3. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots / Screen Recording
+      description: Drag and drop any screenshots or short screen recordings here (if applicable).
+    validations:
+      required: false

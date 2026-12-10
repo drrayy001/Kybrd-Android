@@ -1,0 +1,33 @@
+name: Feature Request
+description: Suggest a new feature, shortcut, or improvement for Kybrd
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for Kybrd? Tell us what problem it solves and how it should work!
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Summary
+      description: A clear description of what you want to see in Kybrd.
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use Case
+      description: When and why would you use this?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives / Examples
+      description: Have you seen this in another keyboard or tool? Any mockups or examples?
+    validations:
+      required: false
