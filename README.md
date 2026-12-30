@@ -26,7 +26,7 @@
 
 Everything Kybrd can do, organised like the app's menus. Each topic says where the feature is, how to use it, every option with its default, and whether it is free or Pro. Click a topic to open it.
 
-Also on the web: **[drrayy001.github.io/Kybrd-Android](https://drrayy001.github.io/Kybrd-Android/)**, with search.
+Also on the web, with search: **[rayylabs.com/kybrd/guide](https://www.rayylabs.com/kybrd/guide/)**
 
 ### Getting Started
 
