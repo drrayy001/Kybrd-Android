@@ -1,3 +1,5 @@
+<img src="assets/kybrd_icon_512.png" alt="Kybrd icon" width="96" height="96">
+
 # Kybrd
 
 **Fast smart Android keyboard with instant text expansion, on-device & cloud AI writing tools, built-in utilities, and deep customization.**
@@ -16,6 +18,15 @@
 | <img src="assets/screenshot-3.png" alt="Kybrd Screenshot 3" width="380"> | <img src="assets/screenshot-4.png" alt="Kybrd Screenshot 4" width="380"> |
 | <img src="assets/screenshot-5.png" alt="Kybrd Screenshot 5" width="380"> | <img src="assets/screenshot-6.png" alt="Kybrd Screenshot 6" width="380"> |
 | <img src="assets/screenshot-7.png" alt="Kybrd Screenshot 7" width="380"> | <img src="assets/screenshot-8.png" alt="Kybrd Screenshot 8" width="380"> |
+
+---
+
+## 📖 User Guide
+
+Everything Kybrd can do, organised like the app's menus: where each feature is, how to use it, every option with its default, and whether it is free or Pro.
+
+- **[Read the guide online](https://drrayy001.github.io/Kybrd-Android/)**
+- Or browse it here on GitHub: [guide/](guide/README.md)
 
 ---
 
