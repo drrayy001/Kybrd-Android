@@ -78,7 +78,7 @@ Some tools show up to 5 favorites on an outer ring when you slide onto them. Sli
 | **Apps** | App Shortcuts | "Choose up to 5 apps to open directly from the radial wheel." |
 | **Currency** | Currency Favorites | "Choose up to 5 currencies for fast symbol and rate insertion." |
 | **GIF** | Favorite GIFs | "Choose up to 5 favorite GIFs to insert directly from the wheel." |
-| **Contacts** | Favorite Contacts | "Choose up to 5 contacts for 1-swipe quick call from the radial wheel." Needs the contacts permission (**Grant Permission**). |
+| **Contacts** | Favorite Contacts | "Choose up to 5 contacts for 1-swipe quick call from the radial wheel." Needs the Contacts permission (**Grant Permission**), and Phone to call without opening the dialer. |
 | **Case & Format** | Text Format Favorites | "Choose up to 5 formats for quick case & style transformation." Choices: UPPERCASE, lowercase, Title Case, Sentence case, aLtErNaTiNg, camelCase, PascalCase, snake_case, kebab-case, Bold, Italic, Code / Monospace, Strikethrough, Underline. |
 | **Fancy Text** | Fancy Font Favorites | "Choose up to 5 styles to convert text or type in fancy fonts." Choices: Script, Double Struck, Fraktur, Circled, Squared, Monospace, Small Caps, Bold Serif, Italic Serif, Bold Italic, Sans-Serif, Bold Sans, Italic Sans, Superscript. |
 

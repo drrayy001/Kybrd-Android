@@ -188,4 +188,4 @@ The limit holds everywhere you can add one. At the limit, the **+** button in th
 
 ## Permissions
 
-Some variables need a permission. If one is missing you see **Permission Required**: "Kybrd needs *permission* permission to use the *action* action. Please grant the permission to enable it." Tap **Grant Permission**. For example, `{location}` needs Location.
+`{location}` needs the Location permission. If it is missing when you add it to a shortcut, you see **Permission Required**. Tap **Grant Permission** and allow it.

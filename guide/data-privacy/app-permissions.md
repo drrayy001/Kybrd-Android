@@ -6,7 +6,9 @@
 
 One place to see and grant every permission Kybrd uses. Each row shows a check mark when it is granted. Tap a row that is not granted to grant it. Tap a granted row to see what it is used for, and **Open Settings** to change it in Android.
 
-Kybrd works with only the required permissions. Grant the optional ones only for the features you use.
+Kybrd works with only the required permissions. Grant the optional ones only for the features you use. A feature also asks by itself when you turn it on.
+
+If you refused a permission before, Android may not ask again. Kybrd then opens the app's page in Android settings: tap **Permissions** and allow it, then come back.
 
 ---
 

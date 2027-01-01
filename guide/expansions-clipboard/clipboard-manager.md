@@ -71,18 +71,18 @@ For free users the subtitles read "Pro Feature · Upgrade to store up to 500 cli
 | **Suggestion Strip Clipboard Chip** | Show copied text in the suggestion strip for 1-tap pasting. | On | Free |
 | **Chip Display Timeout** | How long copied text stays visible in suggestion strip. | 5 Minutes | 30 Seconds (Dismiss quickly), 1 Minute (Standard suggestion duration), 2 Minutes (Extended display), 5 Minutes (Long display), Persistent (Keep until next copy or dismissal) |
 | **Detect Entities in Clips** | Extract OTPs, links, and phone numbers from copied text. | On (Pro), off (free) | **Pro** |
-| **Suggest Recent Screenshots** | Show copied screenshots in the suggestion strip for 1-tap pasting. | On (Pro), off (free) | **Pro** |
+| **Suggest Recent Screenshots** | Show copied screenshots in the suggestion strip for 1-tap pasting. | On (Pro) once photo access is allowed, off (free) | **Pro**. Turning it on asks for photo access. |
 
 ### Verification Codes & OTPs
 
 | Setting | What it does | Default | Choices / Pro |
 |---|---|---|---|
-| **Instant OTP Detection** | Automatically detect verification codes from incoming notifications (SMS, WhatsApp, Telegram, etc.). | On (Pro), off (free) | **Pro**. Needs Notification Access ("Tap to grant Notification Access"). |
+| **Instant OTP Detection** | Automatically detect verification codes from incoming notifications (SMS, WhatsApp, Telegram, etc.). | On (Pro) once notification access is allowed, off (free) | **Pro**. Turning it on opens Android's Notification Access page. |
 | **Suggest Verification Codes (OTPs)** | Where verification codes appear as suggestion chips. | Any Field | **Off** (Do not show OTP suggestion chips), **Code Fields Only** (Show only when focusing OTP / PIN input fields), **Any Field** (Show chip in any input field when OTP is detected) |
 
 **How to use Instant OTP Detection**
 
-1. Turn on **Instant OTP Detection** and tap it to grant **Notification Access** to Kybrd in Android settings.
+1. Turn on **Instant OTP Detection**, tap **Open Settings**, turn on access for Kybrd, then come back.
 2. When a code arrives by SMS or a chat app, it shows up as a chip in the suggestion strip.
 3. Tap the chip to fill the code.
 

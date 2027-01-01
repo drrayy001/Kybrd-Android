@@ -65,10 +65,10 @@ Open the **Contacts** tool from the tools menu.
 | **Smart Contact Triggers** | Turns contact and call shortcuts on or off. On: "Active · Matches contact and calling shortcuts". Free: "Pro Feature · Unlock automatic inline typing triggers". | Off |
 | **Contact Trigger Keywords** | "Keywords and symbol prefixes that trigger contact lookup while typing." | contact, cont, @ |
 | **Contact Execution Mode** | "How contact is inserted when matched." Choices: Manual (Tap chip), On Enter Key, Dynamic Action Key (Enter morphs to Contact button), On Double Space. | Tap Chip Only |
-| **Suggestion Strip Contact Chip** | "Show matching contacts in the suggestion strip for quick sharing." | On |
+| **Suggestion Strip Contact Chip** | "Show matching contacts in the suggestion strip for quick sharing." | On once Contacts is allowed |
 | **Direct Call Trigger Keywords** | "Words that trigger phone calls while typing." | call, dial, phone |
 | **Direct Call Execution Mode** | "How direct call is dialed when matched." Choices: Manual, On Enter Key (Dial call when Enter is pressed), Dynamic Action Key (Enter morphs to Call button), On Double Space (Auto-dial on double space). | Tap Chip Only |
-| **Suggestion Strip Direct Call Chip** | "Show one-tap phone call action in the suggestion strip." | On |
+| **Suggestion Strip Direct Call Chip** | "Show one-tap phone call action in the suggestion strip." | On once Contacts is allowed |
 | **Phone Number Quick Actions** | "Show Call, WhatsApp, and Add Contact chips when typing phone numbers." | On (Pro) |
 
 See [Execution modes](date-and-time.md#execution-modes).

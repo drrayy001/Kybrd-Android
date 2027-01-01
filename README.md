@@ -417,7 +417,7 @@ The limit holds everywhere you can add one. At the limit, the **+** button in th
 
 #### Permissions
 
-Some variables need a permission. If one is missing you see **Permission Required**: "Kybrd needs *permission* permission to use the *action* action. Please grant the permission to enable it." Tap **Grant Permission**. For example, `{location}` needs Location.
+`{location}` needs the Location permission. If it is missing when you add it to a shortcut, you see **Permission Required**. Tap **Grant Permission** and allow it.
 
 </details>
 
@@ -591,18 +591,18 @@ For free users the subtitles read "Pro Feature · Upgrade to store up to 500 cli
 | **Suggestion Strip Clipboard Chip** | Show copied text in the suggestion strip for 1-tap pasting. | On | Free |
 | **Chip Display Timeout** | How long copied text stays visible in suggestion strip. | 5 Minutes | 30 Seconds (Dismiss quickly), 1 Minute (Standard suggestion duration), 2 Minutes (Extended display), 5 Minutes (Long display), Persistent (Keep until next copy or dismissal) |
 | **Detect Entities in Clips** | Extract OTPs, links, and phone numbers from copied text. | On (Pro), off (free) | **Pro** |
-| **Suggest Recent Screenshots** | Show copied screenshots in the suggestion strip for 1-tap pasting. | On (Pro), off (free) | **Pro** |
+| **Suggest Recent Screenshots** | Show copied screenshots in the suggestion strip for 1-tap pasting. | On (Pro) once photo access is allowed, off (free) | **Pro**. Turning it on asks for photo access. |
 
 ##### Verification Codes & OTPs
 
 | Setting | What it does | Default | Choices / Pro |
 |---|---|---|---|
-| **Instant OTP Detection** | Automatically detect verification codes from incoming notifications (SMS, WhatsApp, Telegram, etc.). | On (Pro), off (free) | **Pro**. Needs Notification Access ("Tap to grant Notification Access"). |
+| **Instant OTP Detection** | Automatically detect verification codes from incoming notifications (SMS, WhatsApp, Telegram, etc.). | On (Pro) once notification access is allowed, off (free) | **Pro**. Turning it on opens Android's Notification Access page. |
 | **Suggest Verification Codes (OTPs)** | Where verification codes appear as suggestion chips. | Any Field | **Off** (Do not show OTP suggestion chips), **Code Fields Only** (Show only when focusing OTP / PIN input fields), **Any Field** (Show chip in any input field when OTP is detected) |
 
 **How to use Instant OTP Detection**
 
-1. Turn on **Instant OTP Detection** and tap it to grant **Notification Access** to Kybrd in Android settings.
+1. Turn on **Instant OTP Detection**, tap **Open Settings**, turn on access for Kybrd, then come back.
 2. When a code arrives by SMS or a chat app, it shows up as a chip in the suggestion strip.
 3. Tap the chip to fill the code.
 
@@ -2041,7 +2041,7 @@ Some tools show up to 5 favorites on an outer ring when you slide onto them. Sli
 | **Apps** | App Shortcuts | "Choose up to 5 apps to open directly from the radial wheel." |
 | **Currency** | Currency Favorites | "Choose up to 5 currencies for fast symbol and rate insertion." |
 | **GIF** | Favorite GIFs | "Choose up to 5 favorite GIFs to insert directly from the wheel." |
-| **Contacts** | Favorite Contacts | "Choose up to 5 contacts for 1-swipe quick call from the radial wheel." Needs the contacts permission (**Grant Permission**). |
+| **Contacts** | Favorite Contacts | "Choose up to 5 contacts for 1-swipe quick call from the radial wheel." Needs the Contacts permission (**Grant Permission**), and Phone to call without opening the dialer. |
 | **Case & Format** | Text Format Favorites | "Choose up to 5 formats for quick case & style transformation." Choices: UPPERCASE, lowercase, Title Case, Sentence case, aLtErNaTiNg, camelCase, PascalCase, snake_case, kebab-case, Bold, Italic, Code / Monospace, Strikethrough, Underline. |
 | **Fancy Text** | Fancy Font Favorites | "Choose up to 5 styles to convert text or type in fancy fonts." Choices: Script, Double Struck, Fraktur, Circled, Squared, Monospace, Small Caps, Bold Serif, Italic Serif, Bold Italic, Sans-Serif, Bold Sans, Italic Sans, Superscript. |
 
@@ -2108,19 +2108,19 @@ If nothing is set up, the panel tells you: "No AI provider is set up. Add an API
 
 ##### Download an offline model
 
-1. Open **Smart Tools & AI** → **Writing Tools** → **AI Model**.
-2. Under **AVAILABLE TO DOWNLOAD**, pick a model and tap download. **Gemma 4 E2B** is the default and is marked **Recommended** ("Best overall… Top quality balance for daily typing and rewrites."). It is about 2.6 GB.
-3. Wait for the download ("Downloading 45% (…)"). You can cancel it.
-4. Tap **Test**. "Offline model ready" means it works.
+1. Open **Smart Tools & AI** → **Writing Tools** → **AI Model**. With the offline provider, this opens **Offline AI Models**.
+2. Under **Available Models**, pick a model and tap download. **Gemma 4 E2B** is the default and is marked **Recommended**. It is about 2.6 GB.
+3. Wait for the download. The row shows how much is done, and **X** cancels it. It goes on in the background.
+4. The model moves to **Downloaded Models**. Touch and hold it, then tap **Test**: "Works. Answered in 3.2 s" means it is ready.
 
-Other choices include Gemma 4 E4B, Gemma 3 1B and 4B, Gemma 3n E2B and E4B, SmolLM2, Phi-3 Mini, LFM 2.5 350M, and GGUF models (Qwen 2.5, SmolLM2 1.7B, Llama 3.2 1B, DeepSeek R1 Distill 1.5B). Models are labelled **Recommended**, **Untested** or **Experimental**. A model marked "Heavy for RAM" may be slow on phones with little memory. Some models need you to accept a licence ("License acceptance required") and a Hugging Face token.
+Other choices include Gemma 4 E4B, Gemma 3 1B and 4B, Gemma 3n E2B and E4B, SmolLM2, Phi-3 Mini, LFM 2.5 350M, and GGUF models (Qwen 2.5, SmolLM2 1.7B, Llama 3.2 1B, DeepSeek R1 Distill 1.5B). Models are labelled **Recommended**, **Untested** or **Experimental**. A model marked "Heavy for RAM" may be slow on phones with little memory. Some models need you to accept a licence and a Hugging Face token.
 
-In the same dialog you can also:
+On the same screen you can also:
 
-- **Import a model file** (`.litertlm` or `.task`).
-- **Save a copy to a folder** of a downloaded model, and **Restore saved models** from that folder later (for example after reinstalling).
-- **Delete model**: "This will delete the downloaded model file and free up storage space. You can re-download it anytime."
-- **Filter offline models** by name.
+- **Use a model**: tap it. The one in use has a check mark.
+- **Test, save or delete a model**: touch and hold it. **Save to device** keeps a copy in a folder you choose. A deleted model can be downloaded again any time.
+- **Restore saved models** from that folder later, for example after reinstalling: **⋮** menu.
+- **Import Model File** (`.litertlm`, `.task` or `.gguf`): **⋮** menu.
 
 ##### Use an online provider
 
@@ -2762,10 +2762,10 @@ Open the **Contacts** tool from the tools menu.
 | **Smart Contact Triggers** | Turns contact and call shortcuts on or off. On: "Active · Matches contact and calling shortcuts". Free: "Pro Feature · Unlock automatic inline typing triggers". | Off |
 | **Contact Trigger Keywords** | "Keywords and symbol prefixes that trigger contact lookup while typing." | contact, cont, @ |
 | **Contact Execution Mode** | "How contact is inserted when matched." Choices: Manual (Tap chip), On Enter Key, Dynamic Action Key (Enter morphs to Contact button), On Double Space. | Tap Chip Only |
-| **Suggestion Strip Contact Chip** | "Show matching contacts in the suggestion strip for quick sharing." | On |
+| **Suggestion Strip Contact Chip** | "Show matching contacts in the suggestion strip for quick sharing." | On once Contacts is allowed |
 | **Direct Call Trigger Keywords** | "Words that trigger phone calls while typing." | call, dial, phone |
 | **Direct Call Execution Mode** | "How direct call is dialed when matched." Choices: Manual, On Enter Key (Dial call when Enter is pressed), Dynamic Action Key (Enter morphs to Call button), On Double Space (Auto-dial on double space). | Tap Chip Only |
-| **Suggestion Strip Direct Call Chip** | "Show one-tap phone call action in the suggestion strip." | On |
+| **Suggestion Strip Direct Call Chip** | "Show one-tap phone call action in the suggestion strip." | On once Contacts is allowed |
 | **Phone Number Quick Actions** | "Show Call, WhatsApp, and Add Contact chips when typing phone numbers." | On (Pro) |
 
 See [Execution modes](guide/smart-tools/date-and-time.md#execution-modes).
@@ -3713,7 +3713,9 @@ The numbers are counted on your phone only.
 
 One place to see and grant every permission Kybrd uses. Each row shows a check mark when it is granted. Tap a row that is not granted to grant it. Tap a granted row to see what it is used for, and **Open Settings** to change it in Android.
 
-Kybrd works with only the required permissions. Grant the optional ones only for the features you use.
+Kybrd works with only the required permissions. Grant the optional ones only for the features you use. A feature also asks by itself when you turn it on.
+
+If you refused a permission before, Android may not ask again. Kybrd then opens the app's page in Android settings: tap **Permissions** and allow it, then come back.
 
 ---
 

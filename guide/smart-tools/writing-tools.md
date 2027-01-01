@@ -23,19 +23,19 @@ If nothing is set up, the panel tells you: "No AI provider is set up. Add an API
 
 ### Download an offline model
 
-1. Open **Smart Tools & AI** → **Writing Tools** → **AI Model**.
-2. Under **AVAILABLE TO DOWNLOAD**, pick a model and tap download. **Gemma 4 E2B** is the default and is marked **Recommended** ("Best overall… Top quality balance for daily typing and rewrites."). It is about 2.6 GB.
-3. Wait for the download ("Downloading 45% (…)"). You can cancel it.
-4. Tap **Test**. "Offline model ready" means it works.
+1. Open **Smart Tools & AI** → **Writing Tools** → **AI Model**. With the offline provider, this opens **Offline AI Models**.
+2. Under **Available Models**, pick a model and tap download. **Gemma 4 E2B** is the default and is marked **Recommended**. It is about 2.6 GB.
+3. Wait for the download. The row shows how much is done, and **X** cancels it. It goes on in the background.
+4. The model moves to **Downloaded Models**. Touch and hold it, then tap **Test**: "Works. Answered in 3.2 s" means it is ready.
 
-Other choices include Gemma 4 E4B, Gemma 3 1B and 4B, Gemma 3n E2B and E4B, SmolLM2, Phi-3 Mini, LFM 2.5 350M, and GGUF models (Qwen 2.5, SmolLM2 1.7B, Llama 3.2 1B, DeepSeek R1 Distill 1.5B). Models are labelled **Recommended**, **Untested** or **Experimental**. A model marked "Heavy for RAM" may be slow on phones with little memory. Some models need you to accept a licence ("License acceptance required") and a Hugging Face token.
+Other choices include Gemma 4 E4B, Gemma 3 1B and 4B, Gemma 3n E2B and E4B, SmolLM2, Phi-3 Mini, LFM 2.5 350M, and GGUF models (Qwen 2.5, SmolLM2 1.7B, Llama 3.2 1B, DeepSeek R1 Distill 1.5B). Models are labelled **Recommended**, **Untested** or **Experimental**. A model marked "Heavy for RAM" may be slow on phones with little memory. Some models need you to accept a licence and a Hugging Face token.
 
-In the same dialog you can also:
+On the same screen you can also:
 
-- **Import a model file** (`.litertlm` or `.task`).
-- **Save a copy to a folder** of a downloaded model, and **Restore saved models** from that folder later (for example after reinstalling).
-- **Delete model**: "This will delete the downloaded model file and free up storage space. You can re-download it anytime."
-- **Filter offline models** by name.
+- **Use a model**: tap it. The one in use has a check mark.
+- **Test, save or delete a model**: touch and hold it. **Save to device** keeps a copy in a folder you choose. A deleted model can be downloaded again any time.
+- **Restore saved models** from that folder later, for example after reinstalling: **⋮** menu.
+- **Import Model File** (`.litertlm`, `.task` or `.gguf`): **⋮** menu.
 
 ### Use an online provider
 
