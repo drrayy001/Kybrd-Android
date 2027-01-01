@@ -1,6 +1,6 @@
 # Quick Messages
 
-> **Where:** Home → **Smart Tools & AI** → **Quick Messages** ("Send quick texts and start chats across your messaging apps")
+> **Where:** Home → **Smart Tools & AI** → **Quick Messages**
 >
 > **Free or Pro:** Free
 >
@@ -59,10 +59,6 @@ Each app has its own shortcut. The row shows how to use it (`.wa <contact/number
 |---|---|---|
 | **Message Execution Mode** | "How message is dispatched when matched." Choices: Tap Chip Only, On Enter Key (Dispatch message when Enter is pressed), Dynamic Action Key (Enter morphs to Message button), On Double Space (Auto-dispatch on double space). See [Execution modes](date-and-time.md#execution-modes). | Tap Chip Only |
 | **Suggestion Strip Message Chip** | "Show quick chat and messaging action chips in the suggestion strip." | On |
-
-### Voice Commands · Experimental
-
-Double-tap the mic and say "text mom I'm on my way". Free. See [Voice commands](../typing-input/voice-typing.md#voice-commands).
 
 ---
 

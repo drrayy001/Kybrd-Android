@@ -1,6 +1,6 @@
 # Location Sharing
 
-> **Where:** Home → **Smart Tools & AI** → **Location Sharing** ("Share your current address, GPS coordinates, or map link")
+> **Where:** Home → **Smart Tools & AI** → **Location Sharing**
 >
 > **Free or Pro:** Free
 >
@@ -75,8 +75,4 @@ Open the **Location** tool from the tools menu.
 | **Location Trigger Keywords** | "Words that trigger location insertion while typing." | location, loc, /loc, @loc, my location, where am i |
 | **Execution Mode** | "How location is inserted when matched." Dynamic Action Key turns Enter into a Location button. See [Execution modes](date-and-time.md#execution-modes). | Tap Chip Only |
 | **Suggestion Strip Location Chip** | "Show current location and map link chip in the suggestion strip." | On |
-
-### Voice Commands · Experimental
-
-Double-tap the mic and say "share my location". Free. See [Voice commands](../typing-input/voice-typing.md#voice-commands).
 

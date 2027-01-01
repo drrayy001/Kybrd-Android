@@ -1,6 +1,6 @@
 # Wikipedia
 
-> **Where:** Home → **Smart Tools & AI** → **Wikipedia** ("Search encyclopedia articles and knowledge summaries as you type")
+> **Where:** Home → **Smart Tools & AI** → **Wikipedia**
 >
 > **On the keyboard:** the **Wikipedia** tool
 >

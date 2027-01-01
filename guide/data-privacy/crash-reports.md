@@ -1,6 +1,6 @@
 # Crash reports
 
-> **Where:** Home → **Data & Privacy** → **Crash reports** ("Send anonymous crash logs to improve stability")
+> **Where:** Home → **Data & Privacy** → **Crash reports**
 >
 > **Free or Pro:** Free
 

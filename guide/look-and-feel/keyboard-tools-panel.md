@@ -1,6 +1,6 @@
 # Keyboard Tools Panel
 
-> **Where:** Home → **Keyboard Look & Feel** → **Keyboard Tools Panel** ("Customize quick actions & tool tray visibility")
+> **Where:** Home → **Keyboard Look & Feel** → **Keyboard Tools Panel**
 >
 > **Free or Pro:** Free. The **Quick Action Radial Wheel** is Pro.
 

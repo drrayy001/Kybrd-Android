@@ -94,7 +94,7 @@ When you have Pro, the title at the top reads **Kybrd Pro**.
 
 #### 3. Help on every screen
 
-Most settings screens have a **?** button at the top right. Tap it to open this guide at the page for that screen. The whole guide is in **Support & About** → **User Guide**, and it works without internet.
+The whole guide is in **Support & About** → **User Guide**, and it works without internet. Search it to find a screen or setting.
 
 ---
 
@@ -149,17 +149,16 @@ Locked items show a lock or a Pro badge. Tapping one opens the upgrade screen.
 | Typing, glide typing, gestures | ✓ | ✓ |
 | Automatic corrections, suggestions, personal dictionary | ✓ | ✓ |
 | Voice typing | ✓ | ✓ |
-| Voice commands: reminders, alarm, timer, messages, web search, location | ✓ | ✓ |
-| Voice commands: direct call, app launcher, calculator, currency, units, translate | – | ✓ |
+| Voice reminders (hold the Reminders tool, or **+** in the app) | 3 to try | ✓ |
 | Emojis, GIFs, stickers, emoticons | ✓ | ✓ |
 
 #### Expansions & Clipboard
 
 | Feature | Free | Pro |
 |---|---|---|
-| Text expansions | Up to 10 | Unlimited |
+| Text expansions | Up to 5 | Unlimited |
 | Text expansion folders | Up to 5 | Unlimited |
-| Image expansions | Up to 3 | Unlimited |
+| Image expansions | 1 | Unlimited |
 | Image expansion folders | Up to 5 | Unlimited |
 | Clipboard history size | Up to 25 clips | Up to 500 (100 by default) |
 | Clipboard expiry | 12 or 24 hours | Also 3 days, 7 days, Never |
@@ -199,7 +198,7 @@ The expansion limits hold everywhere, including the **+** buttons in the keyboar
 | [Quick Messages](guide/smart-tools/quick-messages.md) | ✓ | ✓ |
 | [Date & Time](guide/smart-tools/date-and-time.md) | ✓ | ✓ |
 | [Alarm & Timer](guide/smart-tools/alarm-and-timer.md) | ✓ | ✓ |
-| [Reminders](guide/smart-tools/reminders.md) | ✓ | ✓ |
+| [Reminders](guide/smart-tools/reminders.md) | Up to 5 open reminders, added in the app, and 3 voice reminders to try | Unlimited, plus typed triggers (like remind me) and voice reminders |
 | [Location Sharing](guide/smart-tools/location-sharing.md) | ✓ | ✓ |
 | [QR Codes](guide/smart-tools/qr-codes.md) | ✓ | ✓ |
 | [Dictionary](guide/smart-tools/dictionary.md) | ✓ | ✓ |
@@ -232,7 +231,7 @@ The expansion limits hold everywhere, including the **+** buttons in the keyboar
 
 > **Where:** Home → **Text Expansion**
 >
-> **Free or Pro:** Free for up to **10** text expansions and **5** folders. Pro: unlimited.
+> **Free or Pro:** Free for up to **5** text expansions and **5** folders. Pro: unlimited.
 
 Text Expansion turns a short keyword into longer text. Type `/addr` and Kybrd writes your full address; type `brb` and it writes "be right back". Expansions can also hold live values: today's date, what you copied, your location, a field you fill in, a choice list, a counter and more.
 
@@ -412,9 +411,9 @@ Example: `Hi {input:Customer}, your order #{input:Order ID:1001} has shipped.`
 
 #### Free limit
 
-Free users can have **10** active custom text expansions and **5** folders. When you reach the limit you see **Text Expansions Limit**: "Free users are limited to 10 active custom text expansions." It shows "*N* of 10 shortcuts used" with **Upgrade to Pro** and **Dismiss**.
+Free users can have **5** active custom text expansions and **5** folders. When you reach the limit you see **Text Expansions Limit**: "Free users are limited to 5 active custom text expansions." It shows "*N* of 5 shortcuts used" with **Upgrade to Pro** and **Dismiss**.
 
-The limit holds everywhere you can add one. At the limit, the **+** button in the keyboard's Text Expansion panel opens the Pro upgrade screen. A sixth folder shows **Folder Limit Reached**: "Free users can create up to 5 custom folders. Upgrade to Pro for unlimited folders."
+The limit holds everywhere you can add one. At the limit, the **+** button in the keyboard's Text Expansion panel shows **Limit reached**: "Free includes 5 text expansions. Get Kybrd Pro for unlimited." **Purchase** opens the upgrade screen. A sixth folder shows **Folder Limit Reached**: "Free users can create up to 5 custom folders. Upgrade to Pro for unlimited folders."
 
 #### Permissions
 
@@ -427,7 +426,7 @@ Some variables need a permission. If one is missing you see **Permission Require
 
 > **Where:** Home → **Image Expansion**
 >
-> **Free or Pro:** Free for up to **3** saved images and **5** folders. Pro: unlimited images and folders.
+> **Free or Pro:** Free for **1** saved image and **5** folders. Pro: unlimited images and folders.
 
 Image Expansion saves pictures (logos, stickers, QR codes, signatures, memes) and gives each one a keyword. Type the keyword, or pick the image from the keyboard panel, and Kybrd sends the picture into the chat.
 
@@ -512,9 +511,9 @@ Same as for text expansions: **Folders** → **Create Folder**, and **Folder Opt
 
 #### Free limit
 
-Free users can keep **3** active saved images. At the limit you see **Image Expansions Limit**: "Free users are limited to 3 active saved images." It shows "*N* of 3 images used" with **Upgrade to Pro** and **Dismiss**.
+Free users can keep **1** active saved image. At the limit you see **Image Expansions Limit**: "Free users are limited to 1 active saved image." It shows "*N* of 1 images used" with **Upgrade to Pro** and **Dismiss**.
 
-The limit holds everywhere you can add one. At the limit, the **+** button in the keyboard's Image Expansion panel opens the Pro upgrade screen. Free users can also make up to **5** image folders.
+The limit holds everywhere you can add one. At the limit, the **+** button in the keyboard's Image Expansion panel shows **Limit reached**: "Free includes 1 image expansion. Get Kybrd Pro for unlimited." **Purchase** opens the upgrade screen. Free users can also make up to **5** image folders.
 
 </details>
 
@@ -530,8 +529,6 @@ Kybrd remembers what you copy (text, links and images) so you can paste it again
 ---
 
 #### Clipboard history screen (in the app)
-
-> **Screen title:** Clipboard
 
 - Three tabs: **Text**, **Image**, **URL**.
 - **Search** (🔍): type in **Search clipboard…**. Tap **Close Search** to stop.
@@ -569,8 +566,6 @@ When you copy something, it appears as a chip in the suggestion strip. Tap it to
 ---
 
 #### Clipboard Settings
-
-> **Screen title:** Clipboard Manager
 
 ##### Clipboard History
 
@@ -747,8 +742,6 @@ Works the same way as GIFs, with **Search Stickers…** and mood chips (**Love**
 <summary><b>Languages & Layouts</b></summary>
 
 > **Where:** Home → **Typing & Input** → **Languages & Layouts**
->
-> **Screen title:** Manage Languages
 >
 > **Free or Pro:** Free
 
@@ -1272,11 +1265,9 @@ For an email address, the wheel offers **Look up** and **Block** (Pronounce is n
 
 > **Where:** Home → **Typing & Input** → **Voice Typing**
 >
-> **Screen title:** Voice typing
->
-> **Free or Pro:** Free. Voice *commands* for some tools need Pro (see [Voice commands](guide/typing-input/voice-typing.md#voice-commands)). The look of the voice animation is in [Voice Typing Style](guide/look-and-feel/voice-typing-style.md).
+> **Free or Pro:** Free. [Voice reminders](guide/typing-input/voice-typing.md#voice-reminders) are Pro, with 3 to try. The look of the voice animation is in [Voice Typing Style](guide/look-and-feel/voice-typing-style.md).
 
-Speak instead of typing. Kybrd turns your speech into text, adds punctuation and capitals, can clean it up with AI, and can run commands such as "remind me at 9" or "open YouTube".
+Speak instead of typing. Kybrd turns your speech into text, adds punctuation and capitals, and can clean it up with AI. To set reminders by voice, hold the Reminders tool instead.
 
 ---
 
@@ -1290,7 +1281,6 @@ Speak instead of typing. Kybrd turns your speech into text, adds punctuation and
 | Action | Result |
 |---|---|
 | **Tap** the mic | Dictation: type by voice. |
-| **Double-tap** the mic | Command: say a command instead, like "remind me at 9" or "open YouTube". See [Voice commands](guide/typing-input/voice-typing.md#voice-commands). |
 | **Hold** the mic | Hold to talk: Kybrd listens while you hold and types the text when you lift your finger. |
 | **Undo** in the strip after dictating | Removes the last dictation. |
 
@@ -1315,7 +1305,7 @@ If the microphone is blocked you may see **Microphone is muted in system setting
 |---|---|
 | **Off** | The phone's own recognizer. |
 | **Groq (Whisper)** | Whisper large-v3. Fast, with a free daily allowance. |
-| **Gemini** | Gemini Flash. Good with Egyptian Arabic; a smaller free allowance. |
+| **Gemini** | Gemini Flash. A smaller free allowance. |
 
 "An online model hears Arabic, English and both mixed in one sentence, whatever the keyboard language. Each phrase appears after you pause. It needs the internet; when the provider refuses or the connection drops, dictation goes back to the phone's recognizer."
 
@@ -1340,8 +1330,6 @@ You can leave it empty: Kybrd then uses the same provider's key from your AI pro
 **Enter key mode:** "After dictation starts: Both locks hands-free on a quick release and finishes on a longer hold. Hold finishes on release. Toggle keeps listening until you activate it again."
 
 ##### Appearance and personal preferences
-
-"Tap the mic once to type by voice. Double-tap it to give a command instead, like "remind me at 9" or "open YouTube". Which commands work, and the words that start them, are in each tool's settings."
 
 This group opens four pages:
 
@@ -1428,7 +1416,6 @@ When the list is empty you see **No snippets yet**.
 | **Smart capitalization** | Automatically adjust capitalization based on sentence context. | On |
 | **Smart spacing** | Automatically manage leading and trailing spaces around words. | On |
 | **Filter filler words** | Automatically remove "ums", "uhs", stutter repetitions, and hesitation phrases in real time. | On |
-| **Interactive voice edits** | Edit the draft with spoken commands such as delete word or clear all, then finish to insert it. | On |
 | **AI cleanup and voice instructions** | Clean up dictation with your configured AI service and apply saved writing or translation preferences. Turn off to use speech recognition and basic formatting. | On |
 
 **AI cleanup** uses the AI you set up in [Writing Tools](guide/smart-tools/writing-tools.md). With no AI set up, dictation still works with basic formatting.
@@ -1454,8 +1441,8 @@ When the list is empty you see **No snippets yet**.
 
 | Setting | What it does | Default |
 |---|---|---|
-| **English words in English letters** | English words said in Arabic are written in English, so "ابعتلي الريبورت" becomes "ابعتلي الـ report". | On |
-| **Your words** | "Add words the list misses, like "ميتينج = meeting"." Write each word as it is said, then = and how it should be written. Shows "*N* of your own words". | – |
+| **English words in English letters** | English words said in Arabic are written in English. | On |
+| **Your words** | Add words the list misses. Write each word as it is said, then = and how it should be written. Shows "*N* of your own words". | – |
 | **Use text expansions as vocabulary** | Include saved text expansions among the words suggested to the speech service. | On |
 | **Cursor-aware editing** | Use selected text as the target of voice editing instructions. When off, add new speech after the selection. | On |
 | **Retry on a weak connection** | Retry once after a speech connection error, keeping the words already heard. | On |
@@ -1481,36 +1468,46 @@ Each saved dictation has **Copy** and **Delete**.
 
 ---
 
-#### Voice commands
+#### Voice reminders
 
-Double-tap the mic and say a command. "It runs as soon as you stop talking." Each Smart Tool has its own **Voice Commands** card in its settings (for example Smart Tools & AI → Alarm & Timer → **Voice Commands · Alarm · Experimental**). Voice commands are labelled **Experimental**.
+> **Free or Pro:** **Pro**, with 3 to try on the free plan. One counts each time reminders are saved, however many were in the sentence; **Undo** gives it back. The keyboard and the app share the count. After that the bar says "Your free voice reminders are used up", with **Get Pro**.
 
-On each card:
+Touch and hold the **Reminders** tool in the toolbar, say what to remember, and lift your finger, just like holding the mic to talk. A tap still opens the Reminders panel, where the microphone at the top listens without holding. Nothing is typed: what you say becomes reminders in [Reminders](guide/smart-tools/reminders.md). While you hold, the bar shows **Say your reminders…**, in the language you are speaking, and what it hears; you can stop for breath, and it keeps listening until you let go. The reminders are set when you lift your finger.
 
-| Setting | What it does | Default |
+One sentence can hold several reminders, each with its own time. For example:
+
+| You say | Reminders set |
+|---|---|
+| "remind me to call Alex at 5 and buy milk tomorrow morning" | **call Alex** today 5:00 PM, **buy milk** tomorrow 9:00 AM |
+| "remind me tomorrow at 8 to pay the electricity bill and call mom" | **pay the electricity bill** and **call mom**, both tomorrow 8:00 AM |
+| "remind me in 10 minutes to turn off the oven" | **turn off the oven** in 10 minutes |
+| "remind me to buy milk and bread" | one reminder, no time |
+
+You don't need to start with "remind me", but you can. Kybrd understands:
+
+| You can say | For example | Reminder |
 |---|---|---|
-| **Use by voice** | "Double-tap the mic and say it. It runs as soon as you stop talking." When off: "Off · Saying these words does nothing". | On |
-| **Command words** | "Start with one of these words, then say the rest. Add your own words or phrases in any language." | See table |
-| **Try saying** | Example phrases. | – |
+| A day | "tonight", "tomorrow", "the day after tomorrow" | that day |
+| A weekday | "on Friday", "next Monday" | the next one |
+| A day of the month | "the 15th" | this month, or next month if it has passed |
+| A date | "15/5", "16/9/2027", "May 15", "the 15th of May" | the next one to come (day first: 15/5 is 15 May) |
+| An hour | "at 5", "at 7:30 pm" | the next time that hour comes |
+| A part of the day | "in the morning", "at noon", "in the afternoon", "in the evening", "at night" | 9 AM, 12 PM, 3 PM, 7 PM, 8 PM |
+| A wait | "in 2 hours", "in 15 minutes", "in 3 days" | counted from now |
+| A wait said first | "5 hours call Alex" | counted from now |
 
-| Tool | Default command words | Example | Free or Pro |
-|---|---|---|---|
-| Reminders | remind me, set a reminder, reminder | "remind me to pay rent on Friday" | Free |
-| Alarm | alarm, wake me up | "set an alarm for 9 pm" | Free |
-| Timer | timer, countdown | "timer 10 minutes" | Free |
-| Direct call | call, phone, dial | "call 01001234567" | **Pro** |
-| App launcher | open, launch, go to | "open Spotify" | **Pro** |
-| Calculator | calculate, what is, what's, how much is | "what is 15% of 340" | **Pro** |
-| Currency converter | convert, change | "convert 50 euros to dollars" | **Pro** |
-| Unit converter | convert | "5 kilometers to miles" | **Pro** |
-| Translate | translate | "translate good morning to French" | **Pro** |
-| Messages | send, send a message, text, message | "text mom I'm on my way" | Free |
-| Web search | search for, search, look up, nearest | "search YouTube for lofi music" | Free |
-| Location | share my location, my location, where am i | "share my location" | Free |
+A day with no hour rings at 9 AM, and "today" with no hour rings in about an hour. The time words never become part of the reminder: "finish the report today" is the reminder **finish the report**, today. A length inside a task stays part of it: "study for 2 hours" has no time. A time said once for several tasks goes to all of them, but each new day starts its own reminder: "call the clinic today and pay the rent tomorrow" is **call the clinic** today and **pay the rent** tomorrow. Everything you say becomes a reminder, never an alarm or a timer.
 
-If you use Arabic (as a keyboard language, voice language or phone language), Arabic command words are added too, such as فكرني, صحيني, تايمر, اتصل, افتح, احسب, حول, ترجم, ابعت, دور على, ابعت مكاني.
+Voice reminders use no AI: Kybrd reads what you said on your phone with its own rules, so they are set the moment you let go and nothing you say leaves the phone.
 
-**Messages you may see:** "Not a command I know. Say it again…", "*Tool* is turned off in Smart Tools", "Voice commands for *Tool* are off", "*Tool* by voice needs Pro", "Say a time for the alarm", "Say who to call". After a command you can tap **Undo**, **Insert**, **Copy**, **Type it** or **Try again**, depending on the tool.
+After the reminders are set, the bar shows each one as a small chip, such as **Reminder** Tomorrow 8:00 am, in the language you spoke:
+
+- Tap **Undo** (the curved arrow) to take them all back ("Reminder removed").
+- Tap a reminder to edit it in the app: its words, day and time. With several, **Edit** (the pencil) opens them all in the app's [Reminders screen](guide/smart-tools/reminders.md#the-reminders-screen-in-the-app).
+
+If nothing to remember was heard, Kybrd says "Didn't catch a reminder. Say it again…" and listens again. After that it shows "Didn't catch a reminder" with **Try again**.
+
+To turn this off, go to Smart Tools & AI → Reminders and turn off **Voice Reminders**; holding the Reminders tool then opens its panel. Voice reminders also need **Inline Reminder Triggers** and voice typing on.
 
 </details>
 
@@ -1564,8 +1561,6 @@ Long-press any theme to open its sheet. It shows the theme name and **Preset The
 #### Theme Editor
 
 > **Where:** Themes → **My Themes** → **Create Theme**, or hold a theme → **Customize in Theme Editor** / **Edit in Theme Editor**
->
-> **Screen title:** Theme Editor
 
 The editor shows a live keyboard preview at the top and three tabs below it: **Surface**, **Keys** and **Effects**.
 
@@ -1681,7 +1676,7 @@ Each of the three groups has its own speed slider, from **Slow** through **Norma
 <details>
 <summary><b>Voice Typing Style</b></summary>
 
-> **Where:** Home → **Keyboard Look & Feel** → **Voice Typing Style** ("Wave animations & colors while talking")
+> **Where:** Home → **Keyboard Look & Feel** → **Voice Typing Style**
 >
 > **Free or Pro:** **Pro.** Free users see the options with a Pro badge; the keyboard uses the default look.
 
@@ -1713,7 +1708,7 @@ If you change any single option below, the look shows as **Custom**.
 <details>
 <summary><b>Typography & Key Hints</b></summary>
 
-> **Where:** Home → **Keyboard Look & Feel** → **Typography & Key Hints** ("Font scale, corner hints, glide trail & bubble styles")
+> **Where:** Home → **Keyboard Look & Feel** → **Typography & Key Hints**
 >
 > **Free or Pro:** Free, except **Glide Trail Style** and **Preview Bubble Style**: only Ribbon and Classic are free; the others are Pro.
 
@@ -1795,7 +1790,7 @@ Sounds and vibration when you press keys. Both are off by default.
 <details>
 <summary><b>Height & Sizing</b></summary>
 
-> **Where:** Home → **Keyboard Look & Feel** → **Height & Sizing** ("Layout modes, keyboard scale, margins & bottom clearance")
+> **Where:** Home → **Keyboard Look & Feel** → **Height & Sizing**
 >
 > **Free or Pro:** Free
 
@@ -1862,7 +1857,7 @@ The **Resize** tool (or **Resize keyboard** on the one-handed rail) shows handle
 <details>
 <summary><b>Key Rows & Functions</b></summary>
 
-> **Where:** Home → **Keyboard Look & Feel** → **Key Rows & Functions** ("Number row, second-row style, bottom keys & shortcuts")
+> **Where:** Home → **Keyboard Look & Feel** → **Key Rows & Functions**
 >
 > **Free or Pro:** Free
 
@@ -1889,7 +1884,7 @@ Extra rows and keys, and shortcuts you get by holding letter keys.
 <details>
 <summary><b>Toolbar & Suggestion Strip</b></summary>
 
-> **Where:** Home → **Keyboard Look & Feel** → **Toolbar & Suggestion Strip** ("Toolbar strip visibility, icon styles & suggestion chips")
+> **Where:** Home → **Keyboard Look & Feel** → **Toolbar & Suggestion Strip**
 >
 > **Free or Pro:** Free
 
@@ -1929,7 +1924,7 @@ The bar above the keys. When you are not typing it shows the **toolbar** (tools)
 <details>
 <summary><b>Secondary Bar & Arrows</b></summary>
 
-> **Where:** Home → **Keyboard Look & Feel** → **Secondary Bar & Arrows** ("Dedicated action bar, directional arrow keys & Home/End")
+> **Where:** Home → **Keyboard Look & Feel** → **Secondary Bar & Arrows**
 >
 > **Free or Pro:** Free. Changing the **Quick Symbols** row is Pro.
 
@@ -1968,7 +1963,7 @@ For selecting and moving through text with more control, use the **Text Editing*
 <details>
 <summary><b>Keyboard Tools Panel</b></summary>
 
-> **Where:** Home → **Keyboard Look & Feel** → **Keyboard Tools Panel** ("Customize quick actions & tool tray visibility")
+> **Where:** Home → **Keyboard Look & Feel** → **Keyboard Tools Panel**
 >
 > **Free or Pro:** Free. The **Quick Action Radial Wheel** is Pro.
 
@@ -2090,7 +2085,7 @@ Tap the grid button on the left of the toolbar to open the tools menu.
 <details>
 <summary><b>Writing Tools (AI)</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Writing Tools** ("Custom AI prompts, tone personas, and real-time text rewrites")
+> **Where:** Home → **Smart Tools & AI** → **Writing Tools**
 >
 > **On the keyboard:** the **Writing Tools** button (the right-hand quick action on the toolbar, by default)
 >
@@ -2152,11 +2147,11 @@ In **AI Provider** ("AI Model Provider"): "Hold & drag to reorder fallback prior
    - **Another**: makes a new version.
    - **Stop**: stops while the AI is still writing.
 6. Tap a tool chip under the card to run another tool: **Fix grammar**, **Rewrite**, **Summarize**, **Improve**, **Formal**, **Friendly**, and any tools you added.
-7. Or tap **Tell AI what to change** and type your own instruction, like "make it shorter" or "اختصر". Tap the send arrow.
+7. Or tap **Tell AI what to change** and type your own instruction, like "make it shorter". Tap the send arrow.
 
 After you tap **Use this**, an **Undo** chip appears in the suggestion strip for about 15 seconds. Tap it to get your original text back.
 
-- With text in the field, a typed instruction edits that text. With an empty field, it is a question to AI (**Ask AI**).
+- With text in the field, a typed instruction edits that text, and **Use this** replaces it. A question about it, like "is this polite?", gets an answer that goes in at the cursor. With an empty field, it is a question to AI (**Ask AI**).
 - The AI answers in the language you wrote in. If it answers in another language you see "The AI model answered in another language… Try again, or pick a larger model."
 - With no text: "Start typing to use writing tools. Type or select text in any app, then open Writing Tools to fix grammar, rewrite, or change tone with AI."
 - If no AI is set up, Fix grammar can still check **English** offline ("Checked offline (English only)").
@@ -2248,7 +2243,7 @@ Buttons: **Save**, **Cancel**, **Delete** ("Are you sure you want to delete '…
 <details>
 <summary><b>Instant Translate</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Instant Translate** ("Translate messages into 100+ languages as you type")
+> **Where:** Home → **Smart Tools & AI** → **Instant Translate**
 >
 > **On the keyboard:** the **Translate** tool (also on the radial wheel by default)
 >
@@ -2327,10 +2322,6 @@ Your text stays as it is until the translation is ready.
 | **Execution Mode** | "How translation is executed when matched." Choices: Manual (Tap chip), On Enter Key (Translate and insert when Enter is pressed), Dynamic Action Key (Enter morphs to Translate button), On Double Space (Auto-translate on double space). See [Execution modes](guide/smart-tools/date-and-time.md#execution-modes). | Tap Chip Only |
 | **Suggestion Strip Translate Chip** | "Show translation preview chip in the suggestion strip." | On |
 
-##### Voice Commands · Experimental (Pro)
-
-Double-tap the mic and say "translate good morning to French". See [Voice commands](guide/typing-input/voice-typing.md#voice-commands).
-
 ---
 
 **Privacy:** online engines receive the text you translate. Use **AI Translator (LLM)** with **Offline AI (On-Device)** to keep it on your phone.
@@ -2340,7 +2331,7 @@ Double-tap the mic and say "translate good morning to French". See [Voice comman
 <details>
 <summary><b>Math Calculation</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Math Calculation** ("Solve math formulas as you type and paste results with one tap")
+> **Where:** Home → **Smart Tools & AI** → **Math Calculation**
 >
 > **Free or Pro:** The **Calculator** panel is free to use. Inserting its result, the answers while typing, and every setting on this page need **Pro**.
 
@@ -2387,16 +2378,12 @@ Open the **Calculator** tool from the toolbar or tools menu (it is also on the r
 | **Execution Mode** | "How calculation is inserted when matched." Choices: Tap Chip Only, On Enter Key (Insert result when Enter is pressed), Dynamic Action Key (Enter morphs to Calc button), On Double Space (Auto-insert on double space). See [Execution modes](guide/smart-tools/date-and-time.md#execution-modes). | Tap Chip Only |
 | **Suggestion Strip Calculator Chip** | "Show instant math calculation results in the suggestion strip." | On |
 
-##### Voice Commands · Experimental (Pro)
-
-Double-tap the mic and say "what is 15% of 340". Command words: calculate, what is, what's, how much is. See [Voice commands](guide/typing-input/voice-typing.md#voice-commands).
-
 </details>
 
 <details>
 <summary><b>Currency Exchange</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Currency Exchange** ("Live exchange rates for 150+ currencies with offline support")
+> **Where:** Home → **Smart Tools & AI** → **Currency Exchange**
 >
 > **Free or Pro:** The **Currency** panel is free to use. Inserting or copying its result, conversions while typing, and the settings on this page need **Pro**. **Auto-Refresh Rates** is free.
 
@@ -2414,7 +2401,7 @@ Type one of these and tap the chip that appears in the suggestion strip:
 | `$100 to EUR`, `€50 in USD` | The currency you name. |
 | `100 USD =` or `100 USD to` | Your **Default Target Currency**. |
 | `$100 =` or `$100 to` | Your Default Target Currency. |
-| `400 EGP`, `400EGP` | Your Default Target Currency. |
+| `400 CAD`, `400CAD` | Your Default Target Currency. |
 | `$400`, `€50` | Your Default Target Currency. |
 
 ---
@@ -2461,10 +2448,6 @@ The panel lists 36 common currencies, including US Dollar, Euro, British Pound, 
 | **Execution Mode** | "How conversion is inserted when matched." Dynamic Action Key turns Enter into a Currency button. See [Execution modes](guide/smart-tools/date-and-time.md#execution-modes). | Tap Chip Only |
 | **Suggestion Strip Currency Chip** | "Show live currency conversions in the suggestion strip." | On |
 
-##### Voice Commands · Experimental (Pro)
-
-Double-tap the mic and say "convert 50 euros to dollars". See [Voice commands](guide/typing-input/voice-typing.md#voice-commands).
-
 ---
 
 **Limits:** rates come from the internet. Without a connection Kybrd uses the last saved rates.
@@ -2474,7 +2457,7 @@ Double-tap the mic and say "convert 50 euros to dollars". See [Voice commands](g
 <details>
 <summary><b>Unit Conversion</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Unit Conversion** ("Convert length, weight, temperature, and storage units in real time")
+> **Where:** Home → **Smart Tools & AI** → **Unit Conversion**
 >
 > **Free or Pro:** Pro
 
@@ -2522,16 +2505,12 @@ There is no unit panel in the keyboard; unit conversion works from typing and vo
 | **Execution Mode** | "How conversion is inserted when matched." Dynamic Action Key turns Enter into a Unit button. See [Execution modes](guide/smart-tools/date-and-time.md#execution-modes). | Tap Chip Only |
 | **Suggestion Strip Unit Chip** | "Show measurement and unit conversions in the suggestion strip." | On |
 
-##### Voice Commands · Experimental (Pro)
-
-Double-tap the mic and say "5 kilometers to miles". See [Voice commands](guide/typing-input/voice-typing.md#voice-commands).
-
 </details>
 
 <details>
 <summary><b>Web Search</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Web Search** ("Search Google, YouTube, and the web directly from keyboard")
+> **Where:** Home → **Smart Tools & AI** → **Web Search**
 >
 > **Free or Pro:** Free
 
@@ -2544,7 +2523,7 @@ Search Google, YouTube or Google Maps from any text field, or insert a search li
 1. Type a search shortcut, a space, and what you want to find. For example:
    - `/web best pizza near me` (Google Search)
    - `/yt lofi music` (YouTube Search)
-   - `/map Cairo Tower` (Google Maps Search)
+   - `/map Eiffel Tower` (Google Maps Search)
 2. A search chip appears in the suggestion strip. Tap it.
 3. The search opens in your browser or the app.
 
@@ -2589,16 +2568,12 @@ Each engine has its own shortcut. Tap an engine to change it ("Enter shortcut ke
 | **Execution Mode** | "How search query is opened when matched." Choices: Tap Chip Only, On Enter Key (Search when Enter is pressed), Dynamic Action Key (Enter morphs to Search button), On Double Space (Auto-search on double space). See [Execution modes](guide/smart-tools/date-and-time.md#execution-modes). | Tap Chip Only |
 | **Suggestion Strip Search Chips** | "Show search shortcuts and web query chips in the suggestion strip." | On |
 
-##### Voice Commands · Experimental
-
-Double-tap the mic and say "search YouTube for lofi music" or "look up …". Free. See [Voice commands](guide/typing-input/voice-typing.md#voice-commands).
-
 </details>
 
 <details>
 <summary><b>App Shortcuts</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **App Shortcuts** ("Launch your installed apps directly using keyboard triggers")
+> **Where:** Home → **Smart Tools & AI** → **App Shortcuts**
 >
 > **Free or Pro:** The **Apps** panel is free. App suggestions while typing and every setting on this page need **Pro**.
 
@@ -2648,16 +2623,12 @@ Open the **Apps** tool from the tools menu.
 | **Execution Mode** | "How app is launched when matched." Choices: Tap Chip Only, On Enter Key (Launch app when Enter is pressed), Dynamic Action Key (Enter morphs to App button), On Double Space (Auto-launch on double space). See [Execution modes](guide/smart-tools/date-and-time.md#execution-modes). | Tap Chip Only | |
 | **Suggestion Strip App Chip** | "Show matching app launch chips in the suggestion strip." | On | On / Off |
 
-##### Voice Commands · Experimental (Pro)
-
-Double-tap the mic and say "open Spotify". Command words: open, launch, go to. See [Voice commands](guide/typing-input/voice-typing.md#voice-commands).
-
 </details>
 
 <details>
 <summary><b>Quick Messages</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Quick Messages** ("Send quick texts and start chats across your messaging apps")
+> **Where:** Home → **Smart Tools & AI** → **Quick Messages**
 >
 > **Free or Pro:** Free
 >
@@ -2717,10 +2688,6 @@ Each app has its own shortcut. The row shows how to use it (`.wa <contact/number
 | **Message Execution Mode** | "How message is dispatched when matched." Choices: Tap Chip Only, On Enter Key (Dispatch message when Enter is pressed), Dynamic Action Key (Enter morphs to Message button), On Double Space (Auto-dispatch on double space). See [Execution modes](guide/smart-tools/date-and-time.md#execution-modes). | Tap Chip Only |
 | **Suggestion Strip Message Chip** | "Show quick chat and messaging action chips in the suggestion strip." | On |
 
-##### Voice Commands · Experimental
-
-Double-tap the mic and say "text mom I'm on my way". Free. See [Voice commands](guide/typing-input/voice-typing.md#voice-commands).
-
 ---
 
 **Tip:** the message is not sent by itself. The chat opens and you press Send in the app.
@@ -2730,7 +2697,7 @@ Double-tap the mic and say "text mom I'm on my way". Free. See [Voice commands](
 <details>
 <summary><b>Contacts & Calling</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Contacts & Calling** ("Search contacts with @name, paste phone numbers, and call directly")
+> **Where:** Home → **Smart Tools & AI** → **Contacts & Calling**
 >
 > **Free or Pro:** Pro (settings, typing triggers, and the Contacts panel's Insert and Call buttons)
 >
@@ -2746,13 +2713,13 @@ Share a contact's name or number while you type, call someone by name, and get q
 
 **Share a contact**
 
-1. Type `@` and a name (for example `@Ahmed`), or `contact Ahmed`, `cont Ahmed`, or `/contact Ahmed`.
+1. Type `@` and a name (for example `@Alex`), or `contact Alex`, `cont Alex`, or `/contact Alex`.
 2. Matching contacts appear in the suggestion strip.
 3. Tap one to insert its details (see **Output Content**).
 
 **Call someone**
 
-1. Type `call Ahmed`, `dial Ahmed`, `phone Ahmed`, or `/call Ahmed`.
+1. Type `call Alex`, `dial Alex`, `phone Alex`, or `/call Alex`.
 2. Tap the call chip.
 3. The phone dialer opens with the number. With **Auto Dial instantly** on, the call starts at once.
 
@@ -2803,16 +2770,12 @@ Open the **Contacts** tool from the tools menu.
 
 See [Execution modes](guide/smart-tools/date-and-time.md#execution-modes).
 
-##### Voice Commands · Experimental (Pro)
-
-Double-tap the mic and say "call 01001234567" or "call Ahmed". See [Voice commands](guide/typing-input/voice-typing.md#voice-commands).
-
 </details>
 
 <details>
 <summary><b>Date & Time</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Date & Time** ("Insert current date, time, or custom timestamps as you type")
+> **Where:** Home → **Smart Tools & AI** → **Date & Time**
 >
 > **Free or Pro:** Free
 
@@ -2905,7 +2868,7 @@ Some tools, such as Contacts, also offer **Instant (Exact Match)**: the action r
 <details>
 <summary><b>Alarm & Timer</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Alarm & Timer** ("Set clock alarms and countdown timers directly while typing")
+> **Where:** Home → **Smart Tools & AI** → **Alarm & Timer**
 >
 > **Free or Pro:** Free
 
@@ -2968,38 +2931,34 @@ If you type only `timer`, Kybrd uses the **Default Duration** (5 minutes).
 | **Execution Mode** | "How timer is started when matched." Dynamic Action Key turns Enter into a Timer button. | Tap Chip Only |
 | **Suggestion Strip Timer Chip** | "Show countdown timer chip in the suggestion strip." | On |
 
-##### Voice Commands · Alarm · Experimental, and Voice Commands · Timer · Experimental
-
-Double-tap the mic and say "set an alarm for 9 pm" or "timer 10 minutes". Free. See [Voice commands](guide/typing-input/voice-typing.md#voice-commands).
-
 ---
 
 **Limits**
 
 - Alarms and timers are set in your phone's Clock app, so a Clock app that supports alarms must be installed.
-- For a reminder with a task ("remind me to call Ali at 5"), use [Reminders](guide/smart-tools/reminders.md) instead.
+- For a reminder with a task ("remind me to call Alex at 5"), use [Reminders](guide/smart-tools/reminders.md) instead.
 
 </details>
 
 <details>
 <summary><b>Reminders</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Reminders** ("Type or say a trigger like remind me, then the task and time")
+> **Where:** Home → **Smart Tools & AI** → **Reminders**
 >
 > **On the keyboard:** the **Reminders** tool
 >
-> **Free or Pro:** Free
+> **Free or Pro:** Free for up to **5** open reminders, added and edited in the app. Pro: unlimited, plus typed triggers and voice reminders (see [Free and Pro](guide/smart-tools/reminders.md#free-and-pro)).
 >
 > **Needs:** Notifications, and "Alarms & reminders" for on-time alerts
 
-Save a task in one line while you type, like `remind me call Ahmed 5pm`. Kybrd keeps it in a list and reminds you at that time.
+Save a task in one line while you type, like `remind me call Alex 5pm`. Kybrd keeps it in a list and reminds you at that time.
 
 ---
 
 #### Save a reminder while typing
 
 1. In any text field, start a line with `remind me` or `todo`, then the task and the time:
-   - `remind me call Ahmed 5pm`
+   - `remind me call Alex 5pm`
    - `todo buy milk tomorrow 9am`
    - `remind me send the report in 30 min`
 2. A **Save reminder** chip appears in the suggestion strip. With several trigger lines it says **Save 3 reminders**.
@@ -3008,11 +2967,15 @@ Save a task in one line while you type, like `remind me call Ahmed 5pm`. Kybrd k
 
 Put each task on a new line to save many at once. If they are already saved: "These tasks are already in Reminders". If notifications are off: "Saved. Allow notifications in Reminders settings to get the reminder".
 
-Times Kybrd understands include `5pm`, `9:30`, `today`, `tonight`, `tomorrow 9am`, `in 30 min`, and Arabic words such as `النهارده`, `بكرة` and `بعد ساعتين`. Without am/pm, a small hour tomorrow is read as afternoon ("tomorrow 3" = 3 PM).
+Times Kybrd understands include `5pm`, `9:30`, `today`, `tonight`, `tomorrow 9am` and `in 30 min`, in English or Arabic. Without am/pm, a small hour tomorrow is read as afternoon ("tomorrow 3" = 3 PM).
 
-#### Save a reminder by voice
+#### Save reminders by voice
 
-Start voice typing and say the trigger, then the task and time: "remind me to pay rent on Friday". It is saved instead of typed. With voice commands (double-tap the mic) you can say it too. See [Voice Typing](guide/typing-input/voice-typing.md#voice-commands).
+Touch and hold the **Reminders** tool, say what to remember, and lift your finger: "remind me to call Alex at 5 and buy milk tomorrow morning". Nothing is typed. One sentence can hold several reminders, and each gets its own time; here, **call Alex** today at 5:00 PM and **buy milk** tomorrow at 9:00 AM. It works in English and Arabic.
+
+It also understands 24 more languages: Chinese, Czech, Danish, Dutch, French, German, Greek, Hindi, Indonesian and Malay, Italian, Japanese, Korean, Norwegian, Persian, Polish, Portuguese, Romanian, Russian, Spanish, Swedish, Turkish, Ukrainian, Urdu and Vietnamese. For example, "recuérdame llamar a mamá mañana a las 5 de la tarde" sets **llamar a mamá** tomorrow at 5:00 PM. Speak the language the keyboard is set to. In these languages, several reminders in one sentence are split when each has its own time. In any other language the reminder is saved without a time.
+
+The keyboard then shows each reminder as a small chip with the word **Reminder** and its time. Tap **Undo** (the curved arrow) to take them all back. Tap a reminder to edit it in the app; with several, **Edit** (the pencil) opens them all in the app's [Reminders screen](guide/smart-tools/reminders.md#the-reminders-screen-in-the-app). It needs no AI: the keyboard reads what you said on your phone. See [Voice reminders](guide/typing-input/voice-typing.md#voice-reminders).
 
 #### When the reminder rings
 
@@ -3025,17 +2988,51 @@ A reminder you missed shows as "Missed reminder · …".
 
 ---
 
+#### The Reminders screen in the app
+
+> **Where:** Home → **Reminders**
+
+All your reminders, laid out like the Clipboard Manager:
+
+- Tabs at the top: **Upcoming** (soonest first), **No time**, and **Done**, each with how many it holds. Swipe to move between them.
+- Tap a reminder to edit it: change its words, pick the **Day** and **Time** with the phone's own pickers, or **Remove time** so it won't ring. **Delete** removes it.
+- Touch and hold a reminder to delete it. It asks first ("Delete this reminder?"), then offers **Undo**.
+- Tick a reminder to mark it done. Deleting and ticking both offer **Undo**.
+- **+** adds a reminder. A time typed in its words ("call Alex tomorrow at 5") is used when you don't pick one.
+- Touch and hold **+** to [say a reminder](guide/smart-tools/reminders.md#say-a-reminder-in-the-app) instead.
+- If "Alarms & reminders" is not allowed, a note above the list says "Android may deliver reminders a few minutes late. Tap to allow alarms and reminders". Tap it to allow it; reminders already set then ring on the minute too.
+- **⋮** menu:
+  - **Reminder settings** opens the Reminders settings.
+  - **Clear done reminders**: "Clear done reminders? *N* done reminders will be deleted." If none: "No done reminders".
+  - **Delete all reminders**: "Delete all reminders? *N* reminders will be deleted. This cannot be undone." If empty: "The list is already empty".
+
+It is the same list as the keyboard's Reminders panel: a change in one shows in the other.
+
+##### Say a reminder in the app
+
+Touch and hold **+** (the first time you open Reminders, a short guide shows this). A bar opens and listens, in your voice typing language, and shows what it hears. You can lift your finger and talk; when you stop, or tap **✓**, it asks "Is this right?" with each reminder and its time. Nothing is saved until you say yes:
+
+- **Save** adds them to the list.
+- Tap a reminder to change its words, day or time first, or **Delete** it.
+- The microphone button listens again, and **X** closes the bar.
+- With more than one keyboard language, the button with the language's letters (like "EN") switches to the next one.
+
+It understands the same languages as [the keyboard's voice reminders](guide/smart-tools/reminders.md#save-reminders-by-voice), and is part of Kybrd Pro too, with the same [3 to try](guide/typing-input/voice-typing.md#voice-reminders) on the free plan. With **Voice Reminders** or voice typing turned off, the guide is hidden and holding **+** opens the normal editor.
+
+---
+
 #### The Reminders panel on the keyboard
 
-Open the **Reminders** tool.
+Tap the **Reminders** tool. Touch and hold it for [voice reminders](guide/smart-tools/reminders.md#save-reminders-by-voice) instead.
 
+- The microphone at the top listens for a reminder; on the free plan it also shows how many tries are left.
 - Filters at the top: **All**, **Active**, **Done**.
 - Tick a task to mark it done ("Marked as done", with **Undo**).
 - **Set reminder** (bell): pick the day (**Today**, **Tomorrow**, or the **Previous day** / **Next day** arrows) and the **Hour** and **Minute**, then tap **Set reminder** (or **Update**). **Remove reminder** clears it. A time in the past shows "That time has passed".
 - **Delete task** removes it ("Task deleted", with **Undo**).
-- **Clear Finished Tasks** removes ticked tasks.
+- **Clear done reminders** removes ticked ones.
 - Open tasks are on top, newest first, with finished tasks below.
-- Empty list: "Catch a thought before it slips away. Your tasks stay here when you switch apps. Type remind me and the task, or say it while voice typing. Put each task on a new line, then tap save."
+- Empty list: "Catch a thought before it slips away. Your tasks stay here when you switch apps. Tap the microphone and say it, or type remind me and the task. Put each task on a new line, then tap save."
 
 ---
 
@@ -3045,15 +3042,15 @@ Open the **Reminders** tool.
 
 | Setting | What it does | Default |
 |---|---|---|
-| **Inline Reminder Triggers** | On: "Active · Saves reminders from typing and voice typing". Off: "Disabled · Trigger keywords do nothing". | On |
+| **Inline Reminder Triggers** | On: "Active · Saves reminders from typing and voice reminders". Off: "Disabled · Trigger keywords do nothing". | On |
 
 ##### Reminder Triggers & Behavior
 
 | Setting | What it does | Default |
 |---|---|---|
-| **Reminder Trigger Keywords** | "Words that start a reminder, typed or spoken." "Start a line, or a sentence while voice typing, with one of these, then the task and time: remind me call Ahmed 5pm. Add words or short phrases in any language." | todo, remind me |
+| **Reminder Trigger Keywords** | "Words that start a typed reminder." Start a line with one of these, then the task and time. You can add words or short phrases in any language. | todo, remind me |
 | **Suggestion Strip Reminder Chip** | "After a typed trigger line, show a chip that saves it." | On |
-| **Voice Typing Reminders** | "Start voice typing and say a trigger keyword, then the task and time. It is saved instead of typed." | On |
+| **Voice Reminders** | "Hold the Reminders tool and say what to remember, then let go. Several reminders in one sentence are split, and each gets its own time." | On |
 
 ##### Notifications
 
@@ -3061,7 +3058,7 @@ Open the **Reminders** tool.
 |---|---|---|---|
 | **Remind Again After** | "How long a reminder waits when you tap Remind in…" | 1 hour | 10 minutes, 30 minutes, 1 hour, 3 hours |
 
-If permissions are missing, Kybrd asks (**Permission Required**): "Reminders show as notifications and ring at the exact minute. Allow notifications, then alarms and reminders." Without "Alarms & reminders", "Android may ring a few minutes late."
+If permissions are missing, Kybrd asks (**Permission Required**): "Reminders show as notifications and ring at the exact minute. Allow notifications, then alarms and reminders." Without "Alarms & reminders", "Android may ring a few minutes late." With it, a reminder for 6:35 rings at 6:35 exactly.
 
 ##### Clean Up
 
@@ -3069,21 +3066,26 @@ If permissions are missing, Kybrd asks (**Permission Required**): "Reminders sho
 |---|---|---|---|
 | **Auto-delete Finished Tasks** | "Remove ticked tasks after some time." | Never | Never, After 1 day, After 7 days, After 30 days |
 
-##### More options (⋮)
+To clear done reminders or delete them all, use **⋮** on the [Reminders screen](guide/smart-tools/reminders.md#the-reminders-screen-in-the-app).
 
-- **Clear Finished Tasks**: "Clear finished tasks? *N* finished tasks will be deleted." If none: "No finished tasks".
-- **Delete All Tasks**: "Delete all tasks? *N* tasks will be deleted. This cannot be undone." If empty: "The list is already empty".
+---
 
-##### Voice Commands · Experimental
+#### Free and Pro
 
-Double-tap the mic and say "remind me to pay rent on Friday". Free. See [Voice commands](guide/typing-input/voice-typing.md#voice-commands).
+| | Free | Pro |
+|---|---|---|
+| Reminders panel, Reminders screen, editing, notifications, snooze | ✓ | ✓ |
+| Open reminders | Up to 5 (done ones don't count) | Unlimited |
+| Adding a reminder | With **+** on the Reminders screen | Also typed triggers (like remind me) and voice reminders |
+
+At 5 open reminders, **+** shows **Limit reached**: "Free includes 5 open reminders. Get Kybrd Pro for unlimited, or tick one off." **Purchase** opens the upgrade screen. Tick or delete one to make room. On the free plan, the trigger settings show a lock, a trigger's save chip asks for Pro, and you can set reminders by voice 3 times before it asks for Pro. Reminders you already have stay if Pro ends.
 
 </details>
 
 <details>
 <summary><b>Location Sharing</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Location Sharing** ("Share your current address, GPS coordinates, or map link")
+> **Where:** Home → **Smart Tools & AI** → **Location Sharing**
 >
 > **Free or Pro:** Free
 >
@@ -3159,16 +3161,12 @@ Open the **Location** tool from the tools menu.
 | **Execution Mode** | "How location is inserted when matched." Dynamic Action Key turns Enter into a Location button. See [Execution modes](guide/smart-tools/date-and-time.md#execution-modes). | Tap Chip Only |
 | **Suggestion Strip Location Chip** | "Show current location and map link chip in the suggestion strip." | On |
 
-##### Voice Commands · Experimental
-
-Double-tap the mic and say "share my location". Free. See [Voice commands](guide/typing-input/voice-typing.md#voice-commands).
-
 </details>
 
 <details>
 <summary><b>QR Codes</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **QR Codes** ("Make a QR code from text or a link, or scan one, right from the keyboard")
+> **Where:** Home → **Smart Tools & AI** → **QR Codes**
 >
 > **On the keyboard:** the **QR Code** tool
 >
@@ -3226,7 +3224,7 @@ Turn text or a link into a QR code and send it as an image, or scan a QR code wi
 <details>
 <summary><b>Type on Another Device</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Type on Another Device** ("Use this keyboard on your computer or TV over Bluetooth")
+> **Where:** Home → **Smart Tools & AI** → **Type on Another Device**
 >
 > **On the keyboard:** the **Type on TV/PC** tool
 >
@@ -3336,7 +3334,7 @@ The right Shift key is replaced by a **mouse key**:
 <details>
 <summary><b>Dictionary</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Dictionary** ("Look up word definitions, phonetics, and pronunciations")
+> **Where:** Home → **Smart Tools & AI** → **Dictionary**
 >
 > **On the keyboard:** the **Dictionary** tool
 >
@@ -3394,7 +3392,7 @@ Look up a word's meaning, pronunciation, synonyms and examples without leaving y
 <details>
 <summary><b>Wikipedia</b></summary>
 
-> **Where:** Home → **Smart Tools & AI** → **Wikipedia** ("Search encyclopedia articles and knowledge summaries as you type")
+> **Where:** Home → **Smart Tools & AI** → **Wikipedia**
 >
 > **On the keyboard:** the **Wikipedia** tool
 >
@@ -3460,7 +3458,7 @@ Every tool you can open from the keyboard, what it does, and where to read more.
 
 | Tool | What it does | More |
 |---|---|---|
-| **Voice** | Type by voice. Tap to dictate, double-tap for a command, hold to talk. Pinned by default. | [Voice Typing](guide/typing-input/voice-typing.md) |
+| **Voice** | Type by voice. Tap to dictate, hold to talk. Pinned by default. | [Voice Typing](guide/typing-input/voice-typing.md) |
 | **Text Expansion** | Opens your text expansions to insert one. Pinned by default. | [Text Expansion](guide/expansions-clipboard/text-expansion.md) |
 | **Image Expansion** | Opens your saved images to send one. Pinned by default. | [Image Expansion](guide/expansions-clipboard/image-expansion.md) |
 | **Clipboard** | Opens your clipboard history. Pinned by default. | [Clipboard Manager](guide/expansions-clipboard/clipboard-manager.md) |
@@ -3476,7 +3474,7 @@ Every tool you can open from the keyboard, what it does, and where to read more.
 | **Currency** | Currency converter panel. Opens with the number you just typed. Insert and copy are Pro. | [Currency Exchange](guide/smart-tools/currency-exchange.md) |
 | **Calculator** | Calculator panel. Insert is Pro. | [Math Calculation](guide/smart-tools/math-calculation.md) |
 | **Translate** | Translate panel. | [Instant Translate](guide/smart-tools/instant-translate.md) |
-| **Reminders** | Your reminders list. | [Reminders](guide/smart-tools/reminders.md) |
+| **Reminders** | Your reminders list. Hold it to say reminders by voice, and let go to set them (Pro). | [Reminders](guide/smart-tools/reminders.md) |
 | **Wikipedia** | Wikipedia search panel. | [Wikipedia](guide/smart-tools/wikipedia.md) |
 | **Dictionary** | Dictionary panel. | [Dictionary](guide/smart-tools/dictionary.md) |
 | **Contacts** | Contacts panel. Insert and Call are Pro. | [Contacts & Calling](guide/smart-tools/contacts-and-calling.md) |
@@ -3587,12 +3585,12 @@ It runs on the phone (no internet needed).
 
 #### Franco
 
-Turns Franco Arabic (Arabizi), typed on the English keyboard, into Arabic letters. For example, `ana 3ayez a3raf ezayak` becomes `انا عايز اعرف ازيك`.
+Turns Franco Arabic (Arabizi), typed on the English keyboard, into Arabic letters. For example, `mar7aba` becomes `مرحبا`.
 
 1. Type Franco text, or select it.
 2. Tap **Franco**. You see "Converting to Arabic…".
 
-Numbers stand for Arabic letters (`3` = ع, `7` = ح, and so on). Kybrd picks real Arabic words using its dictionary and common Egyptian words.
+Numbers stand for Arabic letters (`3` = ع, `7` = ح, and so on). Kybrd picks real Arabic words using its dictionary and common everyday words.
 
 Messages: "Type or select Franco text first, like 3arabi", "No Franco words to convert", "The text changed. Tap Franco again", "Couldn't convert to Arabic".
 
@@ -3609,7 +3607,7 @@ Hold the **globe** key to open **Change Keyboard Language**. Tap a language to s
 <details>
 <summary><b>Backup & Restore</b></summary>
 
-> **Where:** Home → **Data & Privacy** → **Backup & Restore** ("Google Drive cloud backup & local storage files")
+> **Where:** Home → **Data & Privacy** → **Backup & Restore**
 >
 > **Free or Pro:** Backing up to and restoring from a file on your phone is free. **Google Drive Backup & Sync** (including Automatic Backup) is **Pro**.
 
@@ -3681,7 +3679,7 @@ At least one item must be on ("Select at least one item to back up").
 <details>
 <summary><b>Usage Statistics</b></summary>
 
-> **Where:** Home → **Data & Privacy** → **Usage Statistics** ("Total expansions & keystrokes saved counter")
+> **Where:** Home → **Data & Privacy** → **Usage Statistics**
 >
 > **Free or Pro:** Free
 
@@ -3709,7 +3707,7 @@ The numbers are counted on your phone only.
 <details>
 <summary><b>App Permissions</b></summary>
 
-> **Where:** Home → **Data & Privacy** → **App Permissions** ("Microphone, contacts, location & storage access")
+> **Where:** Home → **Data & Privacy** → **App Permissions**
 >
 > **Free or Pro:** Free
 
@@ -3760,7 +3758,7 @@ Before asking, Kybrd explains (**Screenshot Suggestions**): "To automatically su
 <details>
 <summary><b>Crash reports</b></summary>
 
-> **Where:** Home → **Data & Privacy** → **Crash reports** ("Send anonymous crash logs to improve stability")
+> **Where:** Home → **Data & Privacy** → **Crash reports**
 >
 > **Free or Pro:** Free
 

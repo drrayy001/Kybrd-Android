@@ -2,11 +2,9 @@
 
 > **Where:** Home → **Typing & Input** → **Voice Typing**
 >
-> **Screen title:** Voice typing
->
-> **Free or Pro:** Free. Voice *commands* for some tools need Pro (see [Voice commands](#voice-commands)). The look of the voice animation is in [Voice Typing Style](../look-and-feel/voice-typing-style.md).
+> **Free or Pro:** Free. [Voice reminders](#voice-reminders) are Pro, with 3 to try. The look of the voice animation is in [Voice Typing Style](../look-and-feel/voice-typing-style.md).
 
-Speak instead of typing. Kybrd turns your speech into text, adds punctuation and capitals, can clean it up with AI, and can run commands such as "remind me at 9" or "open YouTube".
+Speak instead of typing. Kybrd turns your speech into text, adds punctuation and capitals, and can clean it up with AI. To set reminders by voice, hold the Reminders tool instead.
 
 ---
 
@@ -20,7 +18,6 @@ Speak instead of typing. Kybrd turns your speech into text, adds punctuation and
 | Action | Result |
 |---|---|
 | **Tap** the mic | Dictation: type by voice. |
-| **Double-tap** the mic | Command: say a command instead, like "remind me at 9" or "open YouTube". See [Voice commands](#voice-commands). |
 | **Hold** the mic | Hold to talk: Kybrd listens while you hold and types the text when you lift your finger. |
 | **Undo** in the strip after dictating | Removes the last dictation. |
 
@@ -45,7 +42,7 @@ If the microphone is blocked you may see **Microphone is muted in system setting
 |---|---|
 | **Off** | The phone's own recognizer. |
 | **Groq (Whisper)** | Whisper large-v3. Fast, with a free daily allowance. |
-| **Gemini** | Gemini Flash. Good with Egyptian Arabic; a smaller free allowance. |
+| **Gemini** | Gemini Flash. A smaller free allowance. |
 
 "An online model hears Arabic, English and both mixed in one sentence, whatever the keyboard language. Each phrase appears after you pause. It needs the internet; when the provider refuses or the connection drops, dictation goes back to the phone's recognizer."
 
@@ -70,8 +67,6 @@ You can leave it empty: Kybrd then uses the same provider's key from your AI pro
 **Enter key mode:** "After dictation starts: Both locks hands-free on a quick release and finishes on a longer hold. Hold finishes on release. Toggle keeps listening until you activate it again."
 
 ### Appearance and personal preferences
-
-"Tap the mic once to type by voice. Double-tap it to give a command instead, like "remind me at 9" or "open YouTube". Which commands work, and the words that start them, are in each tool's settings."
 
 This group opens four pages:
 
@@ -158,7 +153,6 @@ When the list is empty you see **No snippets yet**.
 | **Smart capitalization** | Automatically adjust capitalization based on sentence context. | On |
 | **Smart spacing** | Automatically manage leading and trailing spaces around words. | On |
 | **Filter filler words** | Automatically remove "ums", "uhs", stutter repetitions, and hesitation phrases in real time. | On |
-| **Interactive voice edits** | Edit the draft with spoken commands such as delete word or clear all, then finish to insert it. | On |
 | **AI cleanup and voice instructions** | Clean up dictation with your configured AI service and apply saved writing or translation preferences. Turn off to use speech recognition and basic formatting. | On |
 
 **AI cleanup** uses the AI you set up in [Writing Tools](../smart-tools/writing-tools.md). With no AI set up, dictation still works with basic formatting.
@@ -184,8 +178,8 @@ When the list is empty you see **No snippets yet**.
 
 | Setting | What it does | Default |
 |---|---|---|
-| **English words in English letters** | English words said in Arabic are written in English, so "ابعتلي الريبورت" becomes "ابعتلي الـ report". | On |
-| **Your words** | "Add words the list misses, like "ميتينج = meeting"." Write each word as it is said, then = and how it should be written. Shows "*N* of your own words". | – |
+| **English words in English letters** | English words said in Arabic are written in English. | On |
+| **Your words** | Add words the list misses. Write each word as it is said, then = and how it should be written. Shows "*N* of your own words". | – |
 | **Use text expansions as vocabulary** | Include saved text expansions among the words suggested to the speech service. | On |
 | **Cursor-aware editing** | Use selected text as the target of voice editing instructions. When off, add new speech after the selection. | On |
 | **Retry on a weak connection** | Retry once after a speech connection error, keeping the words already heard. | On |
@@ -211,33 +205,43 @@ Each saved dictation has **Copy** and **Delete**.
 
 ---
 
-## Voice commands
+## Voice reminders
 
-Double-tap the mic and say a command. "It runs as soon as you stop talking." Each Smart Tool has its own **Voice Commands** card in its settings (for example Smart Tools & AI → Alarm & Timer → **Voice Commands · Alarm · Experimental**). Voice commands are labelled **Experimental**.
+> **Free or Pro:** **Pro**, with 3 to try on the free plan. One counts each time reminders are saved, however many were in the sentence; **Undo** gives it back. The keyboard and the app share the count. After that the bar says "Your free voice reminders are used up", with **Get Pro**.
 
-On each card:
+Touch and hold the **Reminders** tool in the toolbar, say what to remember, and lift your finger, just like holding the mic to talk. A tap still opens the Reminders panel, where the microphone at the top listens without holding. Nothing is typed: what you say becomes reminders in [Reminders](../smart-tools/reminders.md). While you hold, the bar shows **Say your reminders…**, in the language you are speaking, and what it hears; you can stop for breath, and it keeps listening until you let go. The reminders are set when you lift your finger.
 
-| Setting | What it does | Default |
+One sentence can hold several reminders, each with its own time. For example:
+
+| You say | Reminders set |
+|---|---|
+| "remind me to call Alex at 5 and buy milk tomorrow morning" | **call Alex** today 5:00 PM, **buy milk** tomorrow 9:00 AM |
+| "remind me tomorrow at 8 to pay the electricity bill and call mom" | **pay the electricity bill** and **call mom**, both tomorrow 8:00 AM |
+| "remind me in 10 minutes to turn off the oven" | **turn off the oven** in 10 minutes |
+| "remind me to buy milk and bread" | one reminder, no time |
+
+You don't need to start with "remind me", but you can. Kybrd understands:
+
+| You can say | For example | Reminder |
 |---|---|---|
-| **Use by voice** | "Double-tap the mic and say it. It runs as soon as you stop talking." When off: "Off · Saying these words does nothing". | On |
-| **Command words** | "Start with one of these words, then say the rest. Add your own words or phrases in any language." | See table |
-| **Try saying** | Example phrases. | – |
+| A day | "tonight", "tomorrow", "the day after tomorrow" | that day |
+| A weekday | "on Friday", "next Monday" | the next one |
+| A day of the month | "the 15th" | this month, or next month if it has passed |
+| A date | "15/5", "16/9/2027", "May 15", "the 15th of May" | the next one to come (day first: 15/5 is 15 May) |
+| An hour | "at 5", "at 7:30 pm" | the next time that hour comes |
+| A part of the day | "in the morning", "at noon", "in the afternoon", "in the evening", "at night" | 9 AM, 12 PM, 3 PM, 7 PM, 8 PM |
+| A wait | "in 2 hours", "in 15 minutes", "in 3 days" | counted from now |
+| A wait said first | "5 hours call Alex" | counted from now |
 
-| Tool | Default command words | Example | Free or Pro |
-|---|---|---|---|
-| Reminders | remind me, set a reminder, reminder | "remind me to pay rent on Friday" | Free |
-| Alarm | alarm, wake me up | "set an alarm for 9 pm" | Free |
-| Timer | timer, countdown | "timer 10 minutes" | Free |
-| Direct call | call, phone, dial | "call 01001234567" | **Pro** |
-| App launcher | open, launch, go to | "open Spotify" | **Pro** |
-| Calculator | calculate, what is, what's, how much is | "what is 15% of 340" | **Pro** |
-| Currency converter | convert, change | "convert 50 euros to dollars" | **Pro** |
-| Unit converter | convert | "5 kilometers to miles" | **Pro** |
-| Translate | translate | "translate good morning to French" | **Pro** |
-| Messages | send, send a message, text, message | "text mom I'm on my way" | Free |
-| Web search | search for, search, look up, nearest | "search YouTube for lofi music" | Free |
-| Location | share my location, my location, where am i | "share my location" | Free |
+A day with no hour rings at 9 AM, and "today" with no hour rings in about an hour. The time words never become part of the reminder: "finish the report today" is the reminder **finish the report**, today. A length inside a task stays part of it: "study for 2 hours" has no time. A time said once for several tasks goes to all of them, but each new day starts its own reminder: "call the clinic today and pay the rent tomorrow" is **call the clinic** today and **pay the rent** tomorrow. Everything you say becomes a reminder, never an alarm or a timer.
 
-If you use Arabic (as a keyboard language, voice language or phone language), Arabic command words are added too, such as فكرني, صحيني, تايمر, اتصل, افتح, احسب, حول, ترجم, ابعت, دور على, ابعت مكاني.
+Voice reminders use no AI: Kybrd reads what you said on your phone with its own rules, so they are set the moment you let go and nothing you say leaves the phone.
 
-**Messages you may see:** "Not a command I know. Say it again…", "*Tool* is turned off in Smart Tools", "Voice commands for *Tool* are off", "*Tool* by voice needs Pro", "Say a time for the alarm", "Say who to call". After a command you can tap **Undo**, **Insert**, **Copy**, **Type it** or **Try again**, depending on the tool.
+After the reminders are set, the bar shows each one as a small chip, such as **Reminder** Tomorrow 8:00 am, in the language you spoke:
+
+- Tap **Undo** (the curved arrow) to take them all back ("Reminder removed").
+- Tap a reminder to edit it in the app: its words, day and time. With several, **Edit** (the pencil) opens them all in the app's [Reminders screen](../smart-tools/reminders.md#the-reminders-screen-in-the-app).
+
+If nothing to remember was heard, Kybrd says "Didn't catch a reminder. Say it again…" and listens again. After that it shows "Didn't catch a reminder" with **Try again**.
+
+To turn this off, go to Smart Tools & AI → Reminders and turn off **Voice Reminders**; holding the Reminders tool then opens its panel. Voice reminders also need **Inline Reminder Triggers** and voice typing on.

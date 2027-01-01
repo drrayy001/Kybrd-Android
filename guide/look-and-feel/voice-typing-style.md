@@ -1,6 +1,6 @@
 # Voice Typing Style
 
-> **Where:** Home → **Keyboard Look & Feel** → **Voice Typing Style** ("Wave animations & colors while talking")
+> **Where:** Home → **Keyboard Look & Feel** → **Voice Typing Style**
 >
 > **Free or Pro:** **Pro.** Free users see the options with a Pro badge; the keyboard uses the default look.
 

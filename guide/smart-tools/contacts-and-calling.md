@@ -1,6 +1,6 @@
 # Contacts & Calling
 
-> **Where:** Home → **Smart Tools & AI** → **Contacts & Calling** ("Search contacts with @name, paste phone numbers, and call directly")
+> **Where:** Home → **Smart Tools & AI** → **Contacts & Calling**
 >
 > **Free or Pro:** Pro (settings, typing triggers, and the Contacts panel's Insert and Call buttons)
 >
@@ -16,13 +16,13 @@ Share a contact's name or number while you type, call someone by name, and get q
 
 **Share a contact**
 
-1. Type `@` and a name (for example `@Ahmed`), or `contact Ahmed`, `cont Ahmed`, or `/contact Ahmed`.
+1. Type `@` and a name (for example `@Alex`), or `contact Alex`, `cont Alex`, or `/contact Alex`.
 2. Matching contacts appear in the suggestion strip.
 3. Tap one to insert its details (see **Output Content**).
 
 **Call someone**
 
-1. Type `call Ahmed`, `dial Ahmed`, `phone Ahmed`, or `/call Ahmed`.
+1. Type `call Alex`, `dial Alex`, `phone Alex`, or `/call Alex`.
 2. Tap the call chip.
 3. The phone dialer opens with the number. With **Auto Dial instantly** on, the call starts at once.
 
@@ -73,6 +73,3 @@ Open the **Contacts** tool from the tools menu.
 
 See [Execution modes](date-and-time.md#execution-modes).
 
-### Voice Commands · Experimental (Pro)
-
-Double-tap the mic and say "call 01001234567" or "call Ahmed". See [Voice commands](../typing-input/voice-typing.md#voice-commands).

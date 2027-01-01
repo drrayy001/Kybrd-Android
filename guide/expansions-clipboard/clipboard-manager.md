@@ -10,8 +10,6 @@ Kybrd remembers what you copy (text, links and images) so you can paste it again
 
 ## Clipboard history screen (in the app)
 
-> **Screen title:** Clipboard
-
 - Three tabs: **Text**, **Image**, **URL**.
 - **Search** (🔍): type in **Search clipboard…**. Tap **Close Search** to stop.
 - **⋮ Menu**: **Clipboard Settings**, **Clear unpinned clips**, **Clear all clips**.
@@ -48,8 +46,6 @@ When you copy something, it appears as a chip in the suggestion strip. Tap it to
 ---
 
 ## Clipboard Settings
-
-> **Screen title:** Clipboard Manager
 
 ### Clipboard History
 

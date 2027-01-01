@@ -14,7 +14,7 @@ Every tool you can open from the keyboard, what it does, and where to read more.
 
 | Tool | What it does | More |
 |---|---|---|
-| **Voice** | Type by voice. Tap to dictate, double-tap for a command, hold to talk. Pinned by default. | [Voice Typing](../typing-input/voice-typing.md) |
+| **Voice** | Type by voice. Tap to dictate, hold to talk. Pinned by default. | [Voice Typing](../typing-input/voice-typing.md) |
 | **Text Expansion** | Opens your text expansions to insert one. Pinned by default. | [Text Expansion](../expansions-clipboard/text-expansion.md) |
 | **Image Expansion** | Opens your saved images to send one. Pinned by default. | [Image Expansion](../expansions-clipboard/image-expansion.md) |
 | **Clipboard** | Opens your clipboard history. Pinned by default. | [Clipboard Manager](../expansions-clipboard/clipboard-manager.md) |
@@ -30,7 +30,7 @@ Every tool you can open from the keyboard, what it does, and where to read more.
 | **Currency** | Currency converter panel. Opens with the number you just typed. Insert and copy are Pro. | [Currency Exchange](../smart-tools/currency-exchange.md) |
 | **Calculator** | Calculator panel. Insert is Pro. | [Math Calculation](../smart-tools/math-calculation.md) |
 | **Translate** | Translate panel. | [Instant Translate](../smart-tools/instant-translate.md) |
-| **Reminders** | Your reminders list. | [Reminders](../smart-tools/reminders.md) |
+| **Reminders** | Your reminders list. Hold it to say reminders by voice, and let go to set them (Pro). | [Reminders](../smart-tools/reminders.md) |
 | **Wikipedia** | Wikipedia search panel. | [Wikipedia](../smart-tools/wikipedia.md) |
 | **Dictionary** | Dictionary panel. | [Dictionary](../smart-tools/dictionary.md) |
 | **Contacts** | Contacts panel. Insert and Call are Pro. | [Contacts & Calling](../smart-tools/contacts-and-calling.md) |
@@ -141,12 +141,12 @@ It runs on the phone (no internet needed).
 
 ## Franco
 
-Turns Franco Arabic (Arabizi), typed on the English keyboard, into Arabic letters. For example, `ana 3ayez a3raf ezayak` becomes `انا عايز اعرف ازيك`.
+Turns Franco Arabic (Arabizi), typed on the English keyboard, into Arabic letters. For example, `mar7aba` becomes `مرحبا`.
 
 1. Type Franco text, or select it.
 2. Tap **Franco**. You see "Converting to Arabic…".
 
-Numbers stand for Arabic letters (`3` = ع, `7` = ح, and so on). Kybrd picks real Arabic words using its dictionary and common Egyptian words.
+Numbers stand for Arabic letters (`3` = ع, `7` = ح, and so on). Kybrd picks real Arabic words using its dictionary and common everyday words.
 
 Messages: "Type or select Franco text first, like 3arabi", "No Franco words to convert", "The text changed. Tap Franco again", "Couldn't convert to Arabic".
 

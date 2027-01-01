@@ -1,6 +1,6 @@
 # Currency Exchange
 
-> **Where:** Home → **Smart Tools & AI** → **Currency Exchange** ("Live exchange rates for 150+ currencies with offline support")
+> **Where:** Home → **Smart Tools & AI** → **Currency Exchange**
 >
 > **Free or Pro:** The **Currency** panel is free to use. Inserting or copying its result, conversions while typing, and the settings on this page need **Pro**. **Auto-Refresh Rates** is free.
 
@@ -18,7 +18,7 @@ Type one of these and tap the chip that appears in the suggestion strip:
 | `$100 to EUR`, `€50 in USD` | The currency you name. |
 | `100 USD =` or `100 USD to` | Your **Default Target Currency**. |
 | `$100 =` or `$100 to` | Your Default Target Currency. |
-| `400 EGP`, `400EGP` | Your Default Target Currency. |
+| `400 CAD`, `400CAD` | Your Default Target Currency. |
 | `$400`, `€50` | Your Default Target Currency. |
 
 ---
@@ -64,10 +64,6 @@ The panel lists 36 common currencies, including US Dollar, Euro, British Pound, 
 | **Inline Currency Trigger** | "Active · Converts currency rates while typing". | On (Pro) |
 | **Execution Mode** | "How conversion is inserted when matched." Dynamic Action Key turns Enter into a Currency button. See [Execution modes](date-and-time.md#execution-modes). | Tap Chip Only |
 | **Suggestion Strip Currency Chip** | "Show live currency conversions in the suggestion strip." | On |
-
-### Voice Commands · Experimental (Pro)
-
-Double-tap the mic and say "convert 50 euros to dollars". See [Voice commands](../typing-input/voice-typing.md#voice-commands).
 
 ---
 

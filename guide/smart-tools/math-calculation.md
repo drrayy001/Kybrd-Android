@@ -1,6 +1,6 @@
 # Math Calculation
 
-> **Where:** Home → **Smart Tools & AI** → **Math Calculation** ("Solve math formulas as you type and paste results with one tap")
+> **Where:** Home → **Smart Tools & AI** → **Math Calculation**
 >
 > **Free or Pro:** The **Calculator** panel is free to use. Inserting its result, the answers while typing, and every setting on this page need **Pro**.
 
@@ -47,6 +47,3 @@ Open the **Calculator** tool from the toolbar or tools menu (it is also on the r
 | **Execution Mode** | "How calculation is inserted when matched." Choices: Tap Chip Only, On Enter Key (Insert result when Enter is pressed), Dynamic Action Key (Enter morphs to Calc button), On Double Space (Auto-insert on double space). See [Execution modes](date-and-time.md#execution-modes). | Tap Chip Only |
 | **Suggestion Strip Calculator Chip** | "Show instant math calculation results in the suggestion strip." | On |
 
-### Voice Commands · Experimental (Pro)
-
-Double-tap the mic and say "what is 15% of 340". Command words: calculate, what is, what's, how much is. See [Voice commands](../typing-input/voice-typing.md#voice-commands).

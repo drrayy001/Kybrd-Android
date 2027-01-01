@@ -1,6 +1,6 @@
 # Writing Tools (AI)
 
-> **Where:** Home → **Smart Tools & AI** → **Writing Tools** ("Custom AI prompts, tone personas, and real-time text rewrites")
+> **Where:** Home → **Smart Tools & AI** → **Writing Tools**
 >
 > **On the keyboard:** the **Writing Tools** button (the right-hand quick action on the toolbar, by default)
 >
@@ -62,11 +62,11 @@ In **AI Provider** ("AI Model Provider"): "Hold & drag to reorder fallback prior
    - **Another**: makes a new version.
    - **Stop**: stops while the AI is still writing.
 6. Tap a tool chip under the card to run another tool: **Fix grammar**, **Rewrite**, **Summarize**, **Improve**, **Formal**, **Friendly**, and any tools you added.
-7. Or tap **Tell AI what to change** and type your own instruction, like "make it shorter" or "اختصر". Tap the send arrow.
+7. Or tap **Tell AI what to change** and type your own instruction, like "make it shorter". Tap the send arrow.
 
 After you tap **Use this**, an **Undo** chip appears in the suggestion strip for about 15 seconds. Tap it to get your original text back.
 
-- With text in the field, a typed instruction edits that text. With an empty field, it is a question to AI (**Ask AI**).
+- With text in the field, a typed instruction edits that text, and **Use this** replaces it. A question about it, like "is this polite?", gets an answer that goes in at the cursor. With an empty field, it is a question to AI (**Ask AI**).
 - The AI answers in the language you wrote in. If it answers in another language you see "The AI model answered in another language… Try again, or pick a larger model."
 - With no text: "Start typing to use writing tools. Type or select text in any app, then open Writing Tools to fix grammar, rewrite, or change tone with AI."
 - If no AI is set up, Fix grammar can still check **English** offline ("Checked offline (English only)").

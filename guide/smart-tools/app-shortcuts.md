@@ -1,6 +1,6 @@
 # App Shortcuts
 
-> **Where:** Home → **Smart Tools & AI** → **App Shortcuts** ("Launch your installed apps directly using keyboard triggers")
+> **Where:** Home → **Smart Tools & AI** → **App Shortcuts**
 >
 > **Free or Pro:** The **Apps** panel is free. App suggestions while typing and every setting on this page need **Pro**.
 
@@ -50,6 +50,3 @@ Open the **Apps** tool from the tools menu.
 | **Execution Mode** | "How app is launched when matched." Choices: Tap Chip Only, On Enter Key (Launch app when Enter is pressed), Dynamic Action Key (Enter morphs to App button), On Double Space (Auto-launch on double space). See [Execution modes](date-and-time.md#execution-modes). | Tap Chip Only | |
 | **Suggestion Strip App Chip** | "Show matching app launch chips in the suggestion strip." | On | On / Off |
 
-### Voice Commands · Experimental (Pro)
-
-Double-tap the mic and say "open Spotify". Command words: open, launch, go to. See [Voice commands](../typing-input/voice-typing.md#voice-commands).

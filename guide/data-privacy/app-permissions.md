@@ -1,6 +1,6 @@
 # App Permissions
 
-> **Where:** Home → **Data & Privacy** → **App Permissions** ("Microphone, contacts, location & storage access")
+> **Where:** Home → **Data & Privacy** → **App Permissions**
 >
 > **Free or Pro:** Free
 

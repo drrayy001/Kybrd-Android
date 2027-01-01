@@ -1,6 +1,6 @@
 # Type on Another Device
 
-> **Where:** Home → **Smart Tools & AI** → **Type on Another Device** ("Use this keyboard on your computer or TV over Bluetooth")
+> **Where:** Home → **Smart Tools & AI** → **Type on Another Device**
 >
 > **On the keyboard:** the **Type on TV/PC** tool
 >

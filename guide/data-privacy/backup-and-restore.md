@@ -1,6 +1,6 @@
 # Backup & Restore
 
-> **Where:** Home → **Data & Privacy** → **Backup & Restore** ("Google Drive cloud backup & local storage files")
+> **Where:** Home → **Data & Privacy** → **Backup & Restore**
 >
 > **Free or Pro:** Backing up to and restoring from a file on your phone is free. **Google Drive Backup & Sync** (including Automatic Backup) is **Pro**.
 

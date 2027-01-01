@@ -1,6 +1,6 @@
 # Date & Time
 
-> **Where:** Home → **Smart Tools & AI** → **Date & Time** ("Insert current date, time, or custom timestamps as you type")
+> **Where:** Home → **Smart Tools & AI** → **Date & Time**
 >
 > **Free or Pro:** Free
 

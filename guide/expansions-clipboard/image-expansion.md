@@ -2,7 +2,7 @@
 
 > **Where:** Home → **Image Expansion**
 >
-> **Free or Pro:** Free for up to **3** saved images and **5** folders. Pro: unlimited images and folders.
+> **Free or Pro:** Free for **1** saved image and **5** folders. Pro: unlimited images and folders.
 
 Image Expansion saves pictures (logos, stickers, QR codes, signatures, memes) and gives each one a keyword. Type the keyword, or pick the image from the keyboard panel, and Kybrd sends the picture into the chat.
 
@@ -87,6 +87,6 @@ Same as for text expansions: **Folders** → **Create Folder**, and **Folder Opt
 
 ## Free limit
 
-Free users can keep **3** active saved images. At the limit you see **Image Expansions Limit**: "Free users are limited to 3 active saved images." It shows "*N* of 3 images used" with **Upgrade to Pro** and **Dismiss**.
+Free users can keep **1** active saved image. At the limit you see **Image Expansions Limit**: "Free users are limited to 1 active saved image." It shows "*N* of 1 images used" with **Upgrade to Pro** and **Dismiss**.
 
-The limit holds everywhere you can add one. At the limit, the **+** button in the keyboard's Image Expansion panel opens the Pro upgrade screen. Free users can also make up to **5** image folders.
+The limit holds everywhere you can add one. At the limit, the **+** button in the keyboard's Image Expansion panel shows **Limit reached**: "Free includes 1 image expansion. Get Kybrd Pro for unlimited." **Purchase** opens the upgrade screen. Free users can also make up to **5** image folders.

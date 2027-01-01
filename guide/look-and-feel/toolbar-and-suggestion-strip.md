@@ -1,6 +1,6 @@
 # Toolbar & Suggestion Strip
 
-> **Where:** Home → **Keyboard Look & Feel** → **Toolbar & Suggestion Strip** ("Toolbar strip visibility, icon styles & suggestion chips")
+> **Where:** Home → **Keyboard Look & Feel** → **Toolbar & Suggestion Strip**
 >
 > **Free or Pro:** Free
 

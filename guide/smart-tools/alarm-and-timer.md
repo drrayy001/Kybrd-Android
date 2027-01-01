@@ -1,6 +1,6 @@
 # Alarm & Timer
 
-> **Where:** Home → **Smart Tools & AI** → **Alarm & Timer** ("Set clock alarms and countdown timers directly while typing")
+> **Where:** Home → **Smart Tools & AI** → **Alarm & Timer**
 >
 > **Free or Pro:** Free
 
@@ -63,13 +63,9 @@ If you type only `timer`, Kybrd uses the **Default Duration** (5 minutes).
 | **Execution Mode** | "How timer is started when matched." Dynamic Action Key turns Enter into a Timer button. | Tap Chip Only |
 | **Suggestion Strip Timer Chip** | "Show countdown timer chip in the suggestion strip." | On |
 
-### Voice Commands · Alarm · Experimental, and Voice Commands · Timer · Experimental
-
-Double-tap the mic and say "set an alarm for 9 pm" or "timer 10 minutes". Free. See [Voice commands](../typing-input/voice-typing.md#voice-commands).
-
 ---
 
 **Limits**
 
 - Alarms and timers are set in your phone's Clock app, so a Clock app that supports alarms must be installed.
-- For a reminder with a task ("remind me to call Ali at 5"), use [Reminders](reminders.md) instead.
+- For a reminder with a task ("remind me to call Alex at 5"), use [Reminders](reminders.md) instead.

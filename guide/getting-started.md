@@ -61,7 +61,7 @@ When you have Pro, the title at the top reads **Kybrd Pro**.
 
 ## 3. Help on every screen
 
-Most settings screens have a **?** button at the top right. Tap it to open this guide at the page for that screen. The whole guide is in **Support & About** → **User Guide**, and it works without internet.
+The whole guide is in **Support & About** → **User Guide**, and it works without internet. Search it to find a screen or setting.
 
 ---
 

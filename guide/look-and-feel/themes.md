@@ -45,8 +45,6 @@ Long-press any theme to open its sheet. It shows the theme name and **Preset The
 ## Theme Editor
 
 > **Where:** Themes → **My Themes** → **Create Theme**, or hold a theme → **Customize in Theme Editor** / **Edit in Theme Editor**
->
-> **Screen title:** Theme Editor
 
 The editor shows a live keyboard preview at the top and three tabs below it: **Surface**, **Keys** and **Effects**.
 

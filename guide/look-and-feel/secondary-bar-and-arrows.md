@@ -1,6 +1,6 @@
 # Secondary Bar & Arrows
 
-> **Where:** Home → **Keyboard Look & Feel** → **Secondary Bar & Arrows** ("Dedicated action bar, directional arrow keys & Home/End")
+> **Where:** Home → **Keyboard Look & Feel** → **Secondary Bar & Arrows**
 >
 > **Free or Pro:** Free. Changing the **Quick Symbols** row is Pro.
 

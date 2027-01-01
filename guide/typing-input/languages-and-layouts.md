@@ -2,8 +2,6 @@
 
 > **Where:** Home → **Typing & Input** → **Languages & Layouts**
 >
-> **Screen title:** Manage Languages
->
 > **Free or Pro:** Free
 
 Kybrd types in more than 300 languages across every major writing system. For each language you pick a key layout (QWERTY, AZERTY, Dvorak and so on) and, where one exists, download an offline dictionary for spelling and word predictions.

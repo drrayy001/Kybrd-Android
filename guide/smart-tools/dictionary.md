@@ -1,6 +1,6 @@
 # Dictionary
 
-> **Where:** Home → **Smart Tools & AI** → **Dictionary** ("Look up word definitions, phonetics, and pronunciations")
+> **Where:** Home → **Smart Tools & AI** → **Dictionary**
 >
 > **On the keyboard:** the **Dictionary** tool
 >

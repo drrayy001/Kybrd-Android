@@ -1,6 +1,6 @@
 # Key Rows & Functions
 
-> **Where:** Home → **Keyboard Look & Feel** → **Key Rows & Functions** ("Number row, second-row style, bottom keys & shortcuts")
+> **Where:** Home → **Keyboard Look & Feel** → **Key Rows & Functions**
 >
 > **Free or Pro:** Free
 

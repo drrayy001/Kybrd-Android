@@ -1,6 +1,6 @@
 # Height & Sizing
 
-> **Where:** Home → **Keyboard Look & Feel** → **Height & Sizing** ("Layout modes, keyboard scale, margins & bottom clearance")
+> **Where:** Home → **Keyboard Look & Feel** → **Height & Sizing**
 >
 > **Free or Pro:** Free
 

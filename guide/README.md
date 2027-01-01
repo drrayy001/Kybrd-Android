@@ -24,7 +24,7 @@ New to Kybrd? Start with **[Getting Started](getting-started.md)**.
 - [Typing & Gestures](typing-input/typing-and-gestures.md): key popups, glide typing, long-press delay and gestures
 - [Automatic Corrections](typing-input/automatic-corrections.md): auto-capitalization, auto-correct and space commit
 - [Suggestions & Personal Dictionary](typing-input/suggestions-and-personal-dictionary.md): next-word prediction and your own words
-- [Voice Typing](typing-input/voice-typing.md): dictation, speech recognition, punctuation and voice commands
+- [Voice Typing](typing-input/voice-typing.md): dictation, speech recognition, punctuation and voice reminders
 
 ## Keyboard Look & Feel
 

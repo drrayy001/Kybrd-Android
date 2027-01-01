@@ -2,7 +2,7 @@
 
 > **Where:** Home → **Text Expansion**
 >
-> **Free or Pro:** Free for up to **10** text expansions and **5** folders. Pro: unlimited.
+> **Free or Pro:** Free for up to **5** text expansions and **5** folders. Pro: unlimited.
 
 Text Expansion turns a short keyword into longer text. Type `/addr` and Kybrd writes your full address; type `brb` and it writes "be right back". Expansions can also hold live values: today's date, what you copied, your location, a field you fill in, a choice list, a counter and more.
 
@@ -182,9 +182,9 @@ Example: `Hi {input:Customer}, your order #{input:Order ID:1001} has shipped.`
 
 ## Free limit
 
-Free users can have **10** active custom text expansions and **5** folders. When you reach the limit you see **Text Expansions Limit**: "Free users are limited to 10 active custom text expansions." It shows "*N* of 10 shortcuts used" with **Upgrade to Pro** and **Dismiss**.
+Free users can have **5** active custom text expansions and **5** folders. When you reach the limit you see **Text Expansions Limit**: "Free users are limited to 5 active custom text expansions." It shows "*N* of 5 shortcuts used" with **Upgrade to Pro** and **Dismiss**.
 
-The limit holds everywhere you can add one. At the limit, the **+** button in the keyboard's Text Expansion panel opens the Pro upgrade screen. A sixth folder shows **Folder Limit Reached**: "Free users can create up to 5 custom folders. Upgrade to Pro for unlimited folders."
+The limit holds everywhere you can add one. At the limit, the **+** button in the keyboard's Text Expansion panel shows **Limit reached**: "Free includes 5 text expansions. Get Kybrd Pro for unlimited." **Purchase** opens the upgrade screen. A sixth folder shows **Folder Limit Reached**: "Free users can create up to 5 custom folders. Upgrade to Pro for unlimited folders."
 
 ## Permissions
 

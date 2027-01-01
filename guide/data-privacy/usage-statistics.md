@@ -1,6 +1,6 @@
 # Usage Statistics
 
-> **Where:** Home → **Data & Privacy** → **Usage Statistics** ("Total expansions & keystrokes saved counter")
+> **Where:** Home → **Data & Privacy** → **Usage Statistics**
 >
 > **Free or Pro:** Free
 

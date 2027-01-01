@@ -1,6 +1,6 @@
 # Typography & Key Hints
 
-> **Where:** Home → **Keyboard Look & Feel** → **Typography & Key Hints** ("Font scale, corner hints, glide trail & bubble styles")
+> **Where:** Home → **Keyboard Look & Feel** → **Typography & Key Hints**
 >
 > **Free or Pro:** Free, except **Glide Trail Style** and **Preview Bubble Style**: only Ribbon and Classic are free; the others are Pro.
 

@@ -14,17 +14,16 @@ Locked items show a lock or a Pro badge. Tapping one opens the upgrade screen.
 | Typing, glide typing, gestures | ✓ | ✓ |
 | Automatic corrections, suggestions, personal dictionary | ✓ | ✓ |
 | Voice typing | ✓ | ✓ |
-| Voice commands: reminders, alarm, timer, messages, web search, location | ✓ | ✓ |
-| Voice commands: direct call, app launcher, calculator, currency, units, translate | – | ✓ |
+| Voice reminders (hold the Reminders tool, or **+** in the app) | 3 to try | ✓ |
 | Emojis, GIFs, stickers, emoticons | ✓ | ✓ |
 
 ## Expansions & Clipboard
 
 | Feature | Free | Pro |
 |---|---|---|
-| Text expansions | Up to 10 | Unlimited |
+| Text expansions | Up to 5 | Unlimited |
 | Text expansion folders | Up to 5 | Unlimited |
-| Image expansions | Up to 3 | Unlimited |
+| Image expansions | 1 | Unlimited |
 | Image expansion folders | Up to 5 | Unlimited |
 | Clipboard history size | Up to 25 clips | Up to 500 (100 by default) |
 | Clipboard expiry | 12 or 24 hours | Also 3 days, 7 days, Never |
@@ -64,7 +63,7 @@ The expansion limits hold everywhere, including the **+** buttons in the keyboar
 | [Quick Messages](smart-tools/quick-messages.md) | ✓ | ✓ |
 | [Date & Time](smart-tools/date-and-time.md) | ✓ | ✓ |
 | [Alarm & Timer](smart-tools/alarm-and-timer.md) | ✓ | ✓ |
-| [Reminders](smart-tools/reminders.md) | ✓ | ✓ |
+| [Reminders](smart-tools/reminders.md) | Up to 5 open reminders, added in the app, and 3 voice reminders to try | Unlimited, plus typed triggers (like remind me) and voice reminders |
 | [Location Sharing](smart-tools/location-sharing.md) | ✓ | ✓ |
 | [QR Codes](smart-tools/qr-codes.md) | ✓ | ✓ |
 | [Dictionary](smart-tools/dictionary.md) | ✓ | ✓ |

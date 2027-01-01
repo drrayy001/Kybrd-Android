@@ -1,6 +1,6 @@
 # QR Codes
 
-> **Where:** Home → **Smart Tools & AI** → **QR Codes** ("Make a QR code from text or a link, or scan one, right from the keyboard")
+> **Where:** Home → **Smart Tools & AI** → **QR Codes**
 >
 > **On the keyboard:** the **QR Code** tool
 >

@@ -1,6 +1,6 @@
 # Unit Conversion
 
-> **Where:** Home → **Smart Tools & AI** → **Unit Conversion** ("Convert length, weight, temperature, and storage units in real time")
+> **Where:** Home → **Smart Tools & AI** → **Unit Conversion**
 >
 > **Free or Pro:** Pro
 
@@ -48,6 +48,3 @@ There is no unit panel in the keyboard; unit conversion works from typing and vo
 | **Execution Mode** | "How conversion is inserted when matched." Dynamic Action Key turns Enter into a Unit button. See [Execution modes](date-and-time.md#execution-modes). | Tap Chip Only |
 | **Suggestion Strip Unit Chip** | "Show measurement and unit conversions in the suggestion strip." | On |
 
-### Voice Commands · Experimental (Pro)
-
-Double-tap the mic and say "5 kilometers to miles". See [Voice commands](../typing-input/voice-typing.md#voice-commands).

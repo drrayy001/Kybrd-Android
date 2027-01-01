@@ -1,6 +1,6 @@
 # Instant Translate
 
-> **Where:** Home → **Smart Tools & AI** → **Instant Translate** ("Translate messages into 100+ languages as you type")
+> **Where:** Home → **Smart Tools & AI** → **Instant Translate**
 >
 > **On the keyboard:** the **Translate** tool (also on the radial wheel by default)
 >
@@ -78,10 +78,6 @@ Your text stays as it is until the translation is ready.
 | **Translation Trigger Keywords** | "Words that trigger translation while typing." | in, write in, translate to, /tr, /translate |
 | **Execution Mode** | "How translation is executed when matched." Choices: Manual (Tap chip), On Enter Key (Translate and insert when Enter is pressed), Dynamic Action Key (Enter morphs to Translate button), On Double Space (Auto-translate on double space). See [Execution modes](date-and-time.md#execution-modes). | Tap Chip Only |
 | **Suggestion Strip Translate Chip** | "Show translation preview chip in the suggestion strip." | On |
-
-### Voice Commands · Experimental (Pro)
-
-Double-tap the mic and say "translate good morning to French". See [Voice commands](../typing-input/voice-typing.md#voice-commands).
 
 ---
 
